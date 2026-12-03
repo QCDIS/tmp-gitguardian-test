@@ -1,0 +1,102 @@
+{
+  "name": "gxx_impl_linux-64",
+  "version": "15.2.0",
+  "build": "hda75c37_19",
+  "build_number": 19,
+  "channel": "https://conda.anaconda.org/conda-forge/linux-64",
+  "subdir": "linux-64",
+  "fn": "gxx_impl_linux-64-15.2.0-hda75c37_19.conda",
+  "md5": "9d41f3899b512199af0a4bb939b83e21",
+  "url": "https://conda.anaconda.org/conda-forge/linux-64/gxx_impl_linux-64-15.2.0-hda75c37_19.conda",
+  "sha256": "3f5288346b9fe233352443b3c2e31f1fde845e39d3e96475fc05ec2e782af158",
+  "depends": [
+    "gcc_impl_linux-64 15.2.0 he0086c7_19",
+    "libstdcxx-devel_linux-64 15.2.0 hd446a21_119",
+    "sysroot_linux-64",
+    "tzdata"
+  ],
+  "constrains": [],
+  "license": "GPL-3.0-only WITH GCC-exception-3.1",
+  "timestamp": 1778269332159,
+  "size": 16356816,
+  "_requested_specs": [],
+  "package_tarball_full_path": "/home/gpelouze/.conda/pkgs/gxx_impl_linux-64-15.2.0-hda75c37_19.conda",
+  "extracted_package_dir": "/home/gpelouze/.conda/pkgs/gxx_impl_linux-64-15.2.0-hda75c37_19",
+  "files": [
+    "bin/x86_64-conda-linux-gnu-c++",
+    "bin/x86_64-conda-linux-gnu-g++",
+    "lib/-gdb.py",
+    "libexec/gcc/x86_64-conda-linux-gnu/15.2.0/cc1plus",
+    "share/gcc-15.2.0/python/libstdcxx/__init__.py",
+    "share/gcc-15.2.0/python/libstdcxx/v6/__init__.py",
+    "share/gcc-15.2.0/python/libstdcxx/v6/printers.py",
+    "share/gcc-15.2.0/python/libstdcxx/v6/xmethods.py"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "bin/x86_64-conda-linux-gnu-c++",
+        "path_type": "hardlink",
+        "sha256": "25d5136f995366a1cc43c6de2450b59a1d7a3dd3b526c6ac95e627b7cf6064ed",
+        "size_in_bytes": 2140376,
+        "sha256_in_prefix": "25d5136f995366a1cc43c6de2450b59a1d7a3dd3b526c6ac95e627b7cf6064ed"
+      },
+      {
+        "_path": "bin/x86_64-conda-linux-gnu-g++",
+        "path_type": "hardlink",
+        "sha256": "25d5136f995366a1cc43c6de2450b59a1d7a3dd3b526c6ac95e627b7cf6064ed",
+        "size_in_bytes": 2140376,
+        "sha256_in_prefix": "25d5136f995366a1cc43c6de2450b59a1d7a3dd3b526c6ac95e627b7cf6064ed"
+      },
+      {
+        "_path": "lib/-gdb.py",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/gcc_compilers_1778265139506/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "e5c09a665b72aa31d5e4e3099659a97b9512e9d7790a25c5331ab17f272f044e",
+        "size_in_bytes": 3431,
+        "sha256_in_prefix": "3f1f430e00bfd2970be95b6d560a41a5e8edf98d096173174c9753d6b6dd244e"
+      },
+      {
+        "_path": "libexec/gcc/x86_64-conda-linux-gnu/15.2.0/cc1plus",
+        "path_type": "hardlink",
+        "sha256": "6074af213bec3d58aa1b226e585f8e713a85da6756f12819fcd7135be34f2bdc",
+        "size_in_bytes": 47458896,
+        "sha256_in_prefix": "6074af213bec3d58aa1b226e585f8e713a85da6756f12819fcd7135be34f2bdc"
+      },
+      {
+        "_path": "share/gcc-15.2.0/python/libstdcxx/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+        "size_in_bytes": 1,
+        "sha256_in_prefix": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+      },
+      {
+        "_path": "share/gcc-15.2.0/python/libstdcxx/v6/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "2cafc1b79bcd4efab8233623bd93c7e1e1a6c29fcf80d5b7787ea9dbfe80dcda",
+        "size_in_bytes": 1149,
+        "sha256_in_prefix": "2cafc1b79bcd4efab8233623bd93c7e1e1a6c29fcf80d5b7787ea9dbfe80dcda"
+      },
+      {
+        "_path": "share/gcc-15.2.0/python/libstdcxx/v6/printers.py",
+        "path_type": "hardlink",
+        "sha256": "26feccb2e10bea3e4cf01462ce1801eded90e3b0ab478f33aceea55acfe5cda3",
+        "size_in_bytes": 112117,
+        "sha256_in_prefix": "26feccb2e10bea3e4cf01462ce1801eded90e3b0ab478f33aceea55acfe5cda3"
+      },
+      {
+        "_path": "share/gcc-15.2.0/python/libstdcxx/v6/xmethods.py",
+        "path_type": "hardlink",
+        "sha256": "ac13a5d60975756f3a6827e5c97521079b482114346c34b58ffd2d25e38762eb",
+        "size_in_bytes": 28943,
+        "sha256_in_prefix": "ac13a5d60975756f3a6827e5c97521079b482114346c34b58ffd2d25e38762eb"
+      }
+    ]
+  },
+  "link": {
+    "source": "/home/gpelouze/.conda/pkgs/gxx_impl_linux-64-15.2.0-hda75c37_19",
+    "type": 1
+  }
+}

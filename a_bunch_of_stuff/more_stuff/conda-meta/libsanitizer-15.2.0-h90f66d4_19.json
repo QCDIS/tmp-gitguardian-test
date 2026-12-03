@@ -1,0 +1,145 @@
+{
+  "name": "libsanitizer",
+  "version": "15.2.0",
+  "build": "h90f66d4_19",
+  "build_number": 19,
+  "channel": "https://conda.anaconda.org/conda-forge/linux-64",
+  "subdir": "linux-64",
+  "fn": "libsanitizer-15.2.0-h90f66d4_19.conda",
+  "md5": "67eef12ce33f7ff99900c212d7076fc2",
+  "url": "https://conda.anaconda.org/conda-forge/linux-64/libsanitizer-15.2.0-h90f66d4_19.conda",
+  "sha256": "7a58892a52739ce4c0f7109de9e91b4353104748eb04fc6441d88e8af444ba99",
+  "depends": [
+    "__glibc >=2.17,<3.0.a0",
+    "libgcc >=15.2.0",
+    "libstdcxx >=15.2.0"
+  ],
+  "constrains": [],
+  "license": "GPL-3.0-only WITH GCC-exception-3.1",
+  "timestamp": 1778269054623,
+  "size": 7930689,
+  "_requested_specs": [],
+  "package_tarball_full_path": "/home/gpelouze/.conda/pkgs/libsanitizer-15.2.0-h90f66d4_19.conda",
+  "extracted_package_dir": "/home/gpelouze/.conda/pkgs/libsanitizer-15.2.0-h90f66d4_19",
+  "files": [
+    "lib/libasan.so",
+    "lib/libasan.so.8",
+    "lib/libasan.so.8.0.0",
+    "lib/libhwasan.so",
+    "lib/libhwasan.so.0",
+    "lib/libhwasan.so.0.0.0",
+    "lib/liblsan.so",
+    "lib/liblsan.so.0",
+    "lib/liblsan.so.0.0.0",
+    "lib/libtsan.so",
+    "lib/libtsan.so.2",
+    "lib/libtsan.so.2.0.0",
+    "lib/libubsan.so",
+    "lib/libubsan.so.1",
+    "lib/libubsan.so.1.0.0"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "lib/libasan.so",
+        "path_type": "softlink",
+        "sha256": "3bc3902698c49e2550ccbcaa5d2b299871f3caf5aede228840c2ffe23e92de71",
+        "size_in_bytes": 10975752
+      },
+      {
+        "_path": "lib/libasan.so.8",
+        "path_type": "softlink",
+        "sha256": "3bc3902698c49e2550ccbcaa5d2b299871f3caf5aede228840c2ffe23e92de71",
+        "size_in_bytes": 10975752
+      },
+      {
+        "_path": "lib/libasan.so.8.0.0",
+        "path_type": "hardlink",
+        "sha256": "3bc3902698c49e2550ccbcaa5d2b299871f3caf5aede228840c2ffe23e92de71",
+        "size_in_bytes": 10975752,
+        "sha256_in_prefix": "3bc3902698c49e2550ccbcaa5d2b299871f3caf5aede228840c2ffe23e92de71"
+      },
+      {
+        "_path": "lib/libhwasan.so",
+        "path_type": "softlink",
+        "sha256": "42f9f0dbcca16fbc67ac745deaffc08735825c7e5e43b698dbd6b8e793dd833b",
+        "size_in_bytes": 5035200
+      },
+      {
+        "_path": "lib/libhwasan.so.0",
+        "path_type": "softlink",
+        "sha256": "42f9f0dbcca16fbc67ac745deaffc08735825c7e5e43b698dbd6b8e793dd833b",
+        "size_in_bytes": 5035200
+      },
+      {
+        "_path": "lib/libhwasan.so.0.0.0",
+        "path_type": "hardlink",
+        "sha256": "42f9f0dbcca16fbc67ac745deaffc08735825c7e5e43b698dbd6b8e793dd833b",
+        "size_in_bytes": 5035200,
+        "sha256_in_prefix": "42f9f0dbcca16fbc67ac745deaffc08735825c7e5e43b698dbd6b8e793dd833b"
+      },
+      {
+        "_path": "lib/liblsan.so",
+        "path_type": "softlink",
+        "sha256": "6ec662abb9202f768b7b374608d95865b7f1dbd9e625d3b17d7558dd7a1900cb",
+        "size_in_bytes": 3970368
+      },
+      {
+        "_path": "lib/liblsan.so.0",
+        "path_type": "softlink",
+        "sha256": "6ec662abb9202f768b7b374608d95865b7f1dbd9e625d3b17d7558dd7a1900cb",
+        "size_in_bytes": 3970368
+      },
+      {
+        "_path": "lib/liblsan.so.0.0.0",
+        "path_type": "hardlink",
+        "sha256": "6ec662abb9202f768b7b374608d95865b7f1dbd9e625d3b17d7558dd7a1900cb",
+        "size_in_bytes": 3970368,
+        "sha256_in_prefix": "6ec662abb9202f768b7b374608d95865b7f1dbd9e625d3b17d7558dd7a1900cb"
+      },
+      {
+        "_path": "lib/libtsan.so",
+        "path_type": "softlink",
+        "sha256": "9693cfc54943deafc52eb24d92b02d59a8ab4a653267b20299e80666a97ca8f9",
+        "size_in_bytes": 8937616
+      },
+      {
+        "_path": "lib/libtsan.so.2",
+        "path_type": "softlink",
+        "sha256": "9693cfc54943deafc52eb24d92b02d59a8ab4a653267b20299e80666a97ca8f9",
+        "size_in_bytes": 8937616
+      },
+      {
+        "_path": "lib/libtsan.so.2.0.0",
+        "path_type": "hardlink",
+        "sha256": "9693cfc54943deafc52eb24d92b02d59a8ab4a653267b20299e80666a97ca8f9",
+        "size_in_bytes": 8937616,
+        "sha256_in_prefix": "9693cfc54943deafc52eb24d92b02d59a8ab4a653267b20299e80666a97ca8f9"
+      },
+      {
+        "_path": "lib/libubsan.so",
+        "path_type": "softlink",
+        "sha256": "cf594d1d6eaf26de39f0091bcebfad1c7c60c0a44679d46dd300ddbb2ca8a9e5",
+        "size_in_bytes": 3469360
+      },
+      {
+        "_path": "lib/libubsan.so.1",
+        "path_type": "softlink",
+        "sha256": "cf594d1d6eaf26de39f0091bcebfad1c7c60c0a44679d46dd300ddbb2ca8a9e5",
+        "size_in_bytes": 3469360
+      },
+      {
+        "_path": "lib/libubsan.so.1.0.0",
+        "path_type": "hardlink",
+        "sha256": "cf594d1d6eaf26de39f0091bcebfad1c7c60c0a44679d46dd300ddbb2ca8a9e5",
+        "size_in_bytes": 3469360,
+        "sha256_in_prefix": "cf594d1d6eaf26de39f0091bcebfad1c7c60c0a44679d46dd300ddbb2ca8a9e5"
+      }
+    ]
+  },
+  "link": {
+    "source": "/home/gpelouze/.conda/pkgs/libsanitizer-15.2.0-h90f66d4_19",
+    "type": 1
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "name": "r-recommended",
+  "version": "4.3",
+  "build": "r43hd8ed1ab_1007",
+  "build_number": 1007,
+  "channel": "https://conda.anaconda.org/conda-forge/noarch",
+  "subdir": "noarch",
+  "fn": "r-recommended-4.3-r43hd8ed1ab_1007.conda",
+  "md5": "155476b8e32f752569a111dd3032c3ee",
+  "url": "https://conda.anaconda.org/conda-forge/noarch/r-recommended-4.3-r43hd8ed1ab_1007.conda",
+  "sha256": "4f0d76416f62c3268ff5abbe048ec1fef415bf6c03cda2e0e43d3041d8b03c7e",
+  "depends": [
+    "r-base >=4.3,<4.4.0a0",
+    "r-boot",
+    "r-class",
+    "r-cluster",
+    "r-codetools",
+    "r-foreign",
+    "r-kernsmooth",
+    "r-lattice",
+    "r-mass",
+    "r-matrix",
+    "r-mgcv",
+    "r-nlme",
+    "r-nnet",
+    "r-rpart",
+    "r-spatial",
+    "r-survival"
+  ],
+  "constrains": [],
+  "noarch": "generic",
+  "license": "GPL-3.0-or-later",
+  "package_type": "noarch_generic",
+  "timestamp": 1722411963859,
+  "size": 18027,
+  "_requested_specs": [],
+  "package_tarball_full_path": "/home/gpelouze/.conda/pkgs/r-recommended-4.3-r43hd8ed1ab_1007.conda",
+  "extracted_package_dir": "/home/gpelouze/.conda/pkgs/r-recommended-4.3-r43hd8ed1ab_1007",
+  "files": [],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": []
+  },
+  "link": {
+    "source": "/home/gpelouze/.conda/pkgs/r-recommended-4.3-r43hd8ed1ab_1007",
+    "type": 1
+  }
+}

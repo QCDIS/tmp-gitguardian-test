@@ -1,0 +1,606 @@
+{
+  "name": "r-renv",
+  "version": "1.0.5",
+  "build": "r43hc72bb7e_0",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/conda-forge/noarch",
+  "subdir": "noarch",
+  "fn": "r-renv-1.0.5-r43hc72bb7e_0.conda",
+  "md5": "b03d5ec8ceb5c7265a604e49b14a7c92",
+  "url": "https://conda.anaconda.org/conda-forge/noarch/r-renv-1.0.5-r43hc72bb7e_0.conda",
+  "sha256": "74b8a66c6b82198be980e9793370ea2ac159316a1abe9c85109a92f6d960faec",
+  "depends": [
+    "r-base >=4.3,<4.4.0a0"
+  ],
+  "constrains": [],
+  "noarch": "generic",
+  "license": "MIT",
+  "package_type": "noarch_generic",
+  "timestamp": 1709178949636,
+  "size": 2071764,
+  "requested_spec": "r-renv=1.0.5",
+  "package_tarball_full_path": "/home/gpelouze/.conda/pkgs/r-renv-1.0.5-r43hc72bb7e_0.conda",
+  "extracted_package_dir": "/home/gpelouze/.conda/pkgs/r-renv-1.0.5-r43hc72bb7e_0",
+  "files": [
+    "lib/R/library/renv/DESCRIPTION",
+    "lib/R/library/renv/INDEX",
+    "lib/R/library/renv/LICENSE",
+    "lib/R/library/renv/Meta/Rd.rds",
+    "lib/R/library/renv/Meta/features.rds",
+    "lib/R/library/renv/Meta/hsearch.rds",
+    "lib/R/library/renv/Meta/links.rds",
+    "lib/R/library/renv/Meta/nsInfo.rds",
+    "lib/R/library/renv/Meta/package.rds",
+    "lib/R/library/renv/Meta/vignette.rds",
+    "lib/R/library/renv/NAMESPACE",
+    "lib/R/library/renv/NEWS.md",
+    "lib/R/library/renv/R/renv",
+    "lib/R/library/renv/R/renv.rdb",
+    "lib/R/library/renv/R/renv.rdx",
+    "lib/R/library/renv/bin/renv",
+    "lib/R/library/renv/bin/renv.bat",
+    "lib/R/library/renv/config.yml",
+    "lib/R/library/renv/doc/ci.R",
+    "lib/R/library/renv/doc/ci.Rmd",
+    "lib/R/library/renv/doc/ci.html",
+    "lib/R/library/renv/doc/docker.R",
+    "lib/R/library/renv/doc/docker.Rmd",
+    "lib/R/library/renv/doc/docker.html",
+    "lib/R/library/renv/doc/faq.R",
+    "lib/R/library/renv/doc/faq.Rmd",
+    "lib/R/library/renv/doc/faq.html",
+    "lib/R/library/renv/doc/index.html",
+    "lib/R/library/renv/doc/package-install.R",
+    "lib/R/library/renv/doc/package-install.Rmd",
+    "lib/R/library/renv/doc/package-install.html",
+    "lib/R/library/renv/doc/package-sources.R",
+    "lib/R/library/renv/doc/package-sources.Rmd",
+    "lib/R/library/renv/doc/package-sources.html",
+    "lib/R/library/renv/doc/packages.R",
+    "lib/R/library/renv/doc/packages.Rmd",
+    "lib/R/library/renv/doc/packages.html",
+    "lib/R/library/renv/doc/packrat.R",
+    "lib/R/library/renv/doc/packrat.Rmd",
+    "lib/R/library/renv/doc/packrat.html",
+    "lib/R/library/renv/doc/profiles.R",
+    "lib/R/library/renv/doc/profiles.Rmd",
+    "lib/R/library/renv/doc/profiles.html",
+    "lib/R/library/renv/doc/python.R",
+    "lib/R/library/renv/doc/python.Rmd",
+    "lib/R/library/renv/doc/python.html",
+    "lib/R/library/renv/doc/renv.R",
+    "lib/R/library/renv/doc/renv.Rmd",
+    "lib/R/library/renv/doc/renv.html",
+    "lib/R/library/renv/doc/rsconnect.R",
+    "lib/R/library/renv/doc/rsconnect.Rmd",
+    "lib/R/library/renv/doc/rsconnect.html",
+    "lib/R/library/renv/help/AnIndex",
+    "lib/R/library/renv/help/aliases.rds",
+    "lib/R/library/renv/help/figures/logo.svg",
+    "lib/R/library/renv/help/paths.rds",
+    "lib/R/library/renv/help/renv.rdb",
+    "lib/R/library/renv/help/renv.rdx",
+    "lib/R/library/renv/html/00Index.html",
+    "lib/R/library/renv/html/R.css",
+    "lib/R/library/renv/repos/src/contrib/PACKAGES",
+    "lib/R/library/renv/repos/src/contrib/PACKAGES.gz",
+    "lib/R/library/renv/repos/src/contrib/PACKAGES.rds",
+    "lib/R/library/renv/repos/src/contrib/renv_1.0.5.tar.gz",
+    "lib/R/library/renv/resources/WELCOME",
+    "lib/R/library/renv/resources/activate.R",
+    "lib/R/library/renv/resources/scripts-git-askpass.cmd",
+    "lib/R/library/renv/resources/scripts-git-askpass.sh",
+    "lib/R/library/renv/resources/vendor/renv.R",
+    "lib/R/library/renv/resources/watchdog-process.R",
+    "lib/R/library/renv/rstudio/addins.dcf"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "lib/R/library/renv/DESCRIPTION",
+        "path_type": "hardlink",
+        "sha256": "163a0d80442d5bc0ecdbc04c9fb9c8793e4c56a52ad1aac33b21f8e828cce965",
+        "size_in_bytes": 1768,
+        "sha256_in_prefix": "163a0d80442d5bc0ecdbc04c9fb9c8793e4c56a52ad1aac33b21f8e828cce965"
+      },
+      {
+        "_path": "lib/R/library/renv/INDEX",
+        "path_type": "hardlink",
+        "sha256": "d64437bde901b1ac95e7b2af6e29da9508f63890c0405e31f0cb2ae1ae890d26",
+        "size_in_bytes": 2115,
+        "sha256_in_prefix": "d64437bde901b1ac95e7b2af6e29da9508f63890c0405e31f0cb2ae1ae890d26"
+      },
+      {
+        "_path": "lib/R/library/renv/LICENSE",
+        "path_type": "hardlink",
+        "sha256": "88cb13bc72ae6e9422255d9923b9666f0aedbaaf8d0462f55bd09282d4d7fd28",
+        "size_in_bytes": 49,
+        "sha256_in_prefix": "88cb13bc72ae6e9422255d9923b9666f0aedbaaf8d0462f55bd09282d4d7fd28"
+      },
+      {
+        "_path": "lib/R/library/renv/Meta/Rd.rds",
+        "path_type": "hardlink",
+        "sha256": "523472c56eea379f5264f2f651b5bcfe1c62f2ebab1a728513709f659a62f8db",
+        "size_in_bytes": 1665,
+        "sha256_in_prefix": "523472c56eea379f5264f2f651b5bcfe1c62f2ebab1a728513709f659a62f8db"
+      },
+      {
+        "_path": "lib/R/library/renv/Meta/features.rds",
+        "path_type": "hardlink",
+        "sha256": "f4aa940a63108c85bf36677544af093b0e06c4c0598b79435e46c6e67b0c9d70",
+        "size_in_bytes": 123,
+        "sha256_in_prefix": "f4aa940a63108c85bf36677544af093b0e06c4c0598b79435e46c6e67b0c9d70"
+      },
+      {
+        "_path": "lib/R/library/renv/Meta/hsearch.rds",
+        "path_type": "hardlink",
+        "sha256": "cda3e9f90de94f62bed110899a1ac0c8b91e779cb8eee8963ac47ffaaee589c1",
+        "size_in_bytes": 1494,
+        "sha256_in_prefix": "cda3e9f90de94f62bed110899a1ac0c8b91e779cb8eee8963ac47ffaaee589c1"
+      },
+      {
+        "_path": "lib/R/library/renv/Meta/links.rds",
+        "path_type": "hardlink",
+        "sha256": "db0090492e0f0cf99158d098f76ce9730e40f4f87b9826db3f64fe3835b2f568",
+        "size_in_bytes": 670,
+        "sha256_in_prefix": "db0090492e0f0cf99158d098f76ce9730e40f4f87b9826db3f64fe3835b2f568"
+      },
+      {
+        "_path": "lib/R/library/renv/Meta/nsInfo.rds",
+        "path_type": "hardlink",
+        "sha256": "e62bd23309209127f57e304cf48e279f91c2a283e3dfb5aa87d885a5574cda27",
+        "size_in_bytes": 753,
+        "sha256_in_prefix": "e62bd23309209127f57e304cf48e279f91c2a283e3dfb5aa87d885a5574cda27"
+      },
+      {
+        "_path": "lib/R/library/renv/Meta/package.rds",
+        "path_type": "hardlink",
+        "sha256": "781a0af0b3d846a283edffae36f52e68fe781de7685d542c0ef02f6c96e3ec56",
+        "size_in_bytes": 1480,
+        "sha256_in_prefix": "781a0af0b3d846a283edffae36f52e68fe781de7685d542c0ef02f6c96e3ec56"
+      },
+      {
+        "_path": "lib/R/library/renv/Meta/vignette.rds",
+        "path_type": "hardlink",
+        "sha256": "dcaf7e2746b124a24cba03430b03e21f9f3675aabd4e599840a9dd44fe878be4",
+        "size_in_bytes": 490,
+        "sha256_in_prefix": "dcaf7e2746b124a24cba03430b03e21f9f3675aabd4e599840a9dd44fe878be4"
+      },
+      {
+        "_path": "lib/R/library/renv/NAMESPACE",
+        "path_type": "hardlink",
+        "sha256": "7e0eddf95731127497c7f54d190e3205847d75b00baba1bc45aa5a4cd8c0b700",
+        "size_in_bytes": 1774,
+        "sha256_in_prefix": "7e0eddf95731127497c7f54d190e3205847d75b00baba1bc45aa5a4cd8c0b700"
+      },
+      {
+        "_path": "lib/R/library/renv/NEWS.md",
+        "path_type": "hardlink",
+        "sha256": "ce8558329463980561aa5f8479a7756332e098476cd8c2cb65488bce42ece5dd",
+        "size_in_bytes": 73682,
+        "sha256_in_prefix": "ce8558329463980561aa5f8479a7756332e098476cd8c2cb65488bce42ece5dd"
+      },
+      {
+        "_path": "lib/R/library/renv/R/renv",
+        "path_type": "hardlink",
+        "sha256": "570ca456b280cdeb201ef5ebdf22dc8f80092e2c0c68e33c7f73340e420f3759",
+        "size_in_bytes": 1058,
+        "sha256_in_prefix": "570ca456b280cdeb201ef5ebdf22dc8f80092e2c0c68e33c7f73340e420f3759"
+      },
+      {
+        "_path": "lib/R/library/renv/R/renv.rdb",
+        "path_type": "hardlink",
+        "sha256": "812afa99ab65caf98b3b55dd0e2e3176f9d3c09e28e88d9dc9b852571ff7ae71",
+        "size_in_bytes": 1208669,
+        "sha256_in_prefix": "812afa99ab65caf98b3b55dd0e2e3176f9d3c09e28e88d9dc9b852571ff7ae71"
+      },
+      {
+        "_path": "lib/R/library/renv/R/renv.rdx",
+        "path_type": "hardlink",
+        "sha256": "b2db505350b588142b8f062b9bd2003773e80af295efa81b994905dc835ed838",
+        "size_in_bytes": 19005,
+        "sha256_in_prefix": "b2db505350b588142b8f062b9bd2003773e80af295efa81b994905dc835ed838"
+      },
+      {
+        "_path": "lib/R/library/renv/bin/renv",
+        "path_type": "hardlink",
+        "sha256": "2a9569bb8754d78cbba05544ec3f742010f1d2637feb96517ea793c3447c378c",
+        "size_in_bytes": 222,
+        "sha256_in_prefix": "2a9569bb8754d78cbba05544ec3f742010f1d2637feb96517ea793c3447c378c"
+      },
+      {
+        "_path": "lib/R/library/renv/bin/renv.bat",
+        "path_type": "hardlink",
+        "sha256": "f7df9b8f9e993e546b5588e917a6c72a5f2d6d46f91f87b2b14d261925895311",
+        "size_in_bytes": 109,
+        "sha256_in_prefix": "f7df9b8f9e993e546b5588e917a6c72a5f2d6d46f91f87b2b14d261925895311"
+      },
+      {
+        "_path": "lib/R/library/renv/config.yml",
+        "path_type": "hardlink",
+        "sha256": "444287565ea0833138396fd3ca9a761c1f136db99e66c260e9a2841fdd96afde",
+        "size_in_bytes": 14348,
+        "sha256_in_prefix": "444287565ea0833138396fd3ca9a761c1f136db99e66c260e9a2841fdd96afde"
+      },
+      {
+        "_path": "lib/R/library/renv/doc/ci.R",
+        "path_type": "hardlink",
+        "sha256": "aa4815a0e40b4fcda0ff81b151bd8fc410ac3fb26580519cabd8bc32a8c326b2",
+        "size_in_bytes": 143,
+        "sha256_in_prefix": "aa4815a0e40b4fcda0ff81b151bd8fc410ac3fb26580519cabd8bc32a8c326b2"
+      },
+      {
+        "_path": "lib/R/library/renv/doc/ci.Rmd",
+        "path_type": "hardlink",
+        "sha256": "d77819455c27a4f9f7e7dd48ca6086abf5b849036b01419234882381423e9186",
+        "size_in_bytes": 3588,
+        "sha256_in_prefix": "d77819455c27a4f9f7e7dd48ca6086abf5b849036b01419234882381423e9186"
+      },
+      {
+        "_path": "lib/R/library/renv/doc/ci.html",
+        "path_type": "hardlink",
+        "sha256": "d14ff978dd393fc83a2b9e4c11d36e4388698da5d5b2f2fc0762fdcbbe90dbe9",
+        "size_in_bytes": 15312,
+        "sha256_in_prefix": "d14ff978dd393fc83a2b9e4c11d36e4388698da5d5b2f2fc0762fdcbbe90dbe9"
+      },
+      {
+        "_path": "lib/R/library/renv/doc/docker.R",
+        "path_type": "hardlink",
+        "sha256": "aa4815a0e40b4fcda0ff81b151bd8fc410ac3fb26580519cabd8bc32a8c326b2",
+        "size_in_bytes": 143,
+        "sha256_in_prefix": "aa4815a0e40b4fcda0ff81b151bd8fc410ac3fb26580519cabd8bc32a8c326b2"
+      },
+      {
+        "_path": "lib/R/library/renv/doc/docker.Rmd",
+        "path_type": "hardlink",
+        "sha256": "1c4d94cc3b9f79b15c1cf0f5ad47e360abe8a1b7f514d063e596a391f9327c5d",
+        "size_in_bytes": 13019,
+        "sha256_in_prefix": "1c4d94cc3b9f79b15c1cf0f5ad47e360abe8a1b7f514d063e596a391f9327c5d"
+      },
+      {
+        "_path": "lib/R/library/renv/doc/docker.html",
+        "path_type": "hardlink",
+        "sha256": "ae0f33e641c6af150d777523a7a01d616ad92109ec044077f3a2b94bffbbd19f",
+        "size_in_bytes": 19147,
+        "sha256_in_prefix": "ae0f33e641c6af150d777523a7a01d616ad92109ec044077f3a2b94bffbbd19f"
+      },
+      {
+        "_path": "lib/R/library/renv/doc/faq.R",
+        "path_type": "hardlink",
+        "sha256": "bef3844fa96a839dc5a54c91b06482b11ad194951d3ff0089f3ddaf75a36d22c",
+        "size_in_bytes": 642,
+        "sha256_in_prefix": "bef3844fa96a839dc5a54c91b06482b11ad194951d3ff0089f3ddaf75a36d22c"
+      },
+      {
+        "_path": "lib/R/library/renv/doc/faq.Rmd",
+        "path_type": "hardlink",
+        "sha256": "420a4537907a2a66454dcf7f62665fe8f778bbfb5b180606d5ebb90458435295",
+        "size_in_bytes": 6268,
+        "sha256_in_prefix": "420a4537907a2a66454dcf7f62665fe8f778bbfb5b180606d5ebb90458435295"
+      },
+      {
+        "_path": "lib/R/library/renv/doc/faq.html",
+        "path_type": "hardlink",
+        "sha256": "88f2f8ac1f9462e874fb4f66be5f5d2d9e7b09fcc0d3cbacf5e6a35a0ed0c14b",
+        "size_in_bytes": 16596,
+        "sha256_in_prefix": "88f2f8ac1f9462e874fb4f66be5f5d2d9e7b09fcc0d3cbacf5e6a35a0ed0c14b"
+      },
+      {
+        "_path": "lib/R/library/renv/doc/index.html",
+        "path_type": "hardlink",
+        "sha256": "ddaac144003c3ccb7fb43a776679b0115deff350e3d71db34a37ca74728db977",
+        "size_in_bytes": 6511,
+        "sha256_in_prefix": "ddaac144003c3ccb7fb43a776679b0115deff350e3d71db34a37ca74728db977"
+      },
+      {
+        "_path": "lib/R/library/renv/doc/package-install.R",
+        "path_type": "hardlink",
+        "sha256": "6332d199079162b8e7d131f6d377f88a1f39dde41997b6c9e12f568da4bcfa3c",
+        "size_in_bytes": 1893,
+        "sha256_in_prefix": "6332d199079162b8e7d131f6d377f88a1f39dde41997b6c9e12f568da4bcfa3c"
+      },
+      {
+        "_path": "lib/R/library/renv/doc/package-install.Rmd",
+        "path_type": "hardlink",
+        "sha256": "55eb7a8db6bbcdee0c26543db6ef88f795f0323c2fba2deb4d9028f46aa5ed48",
+        "size_in_bytes": 17895,
+        "sha256_in_prefix": "55eb7a8db6bbcdee0c26543db6ef88f795f0323c2fba2deb4d9028f46aa5ed48"
+      },
+      {
+        "_path": "lib/R/library/renv/doc/package-install.html",
+        "path_type": "hardlink",
+        "sha256": "7d812439704e7d5e9c1850edc81b9c8a8ba695df9b12cd8486cbab15b1bb8c9b",
+        "size_in_bytes": 37520,
+        "sha256_in_prefix": "7d812439704e7d5e9c1850edc81b9c8a8ba695df9b12cd8486cbab15b1bb8c9b"
+      },
+      {
+        "_path": "lib/R/library/renv/doc/package-sources.R",
+        "path_type": "hardlink",
+        "sha256": "2d1166153954b4e48425491df2b9e801110c5c25a5d571367772dd58a94b73f4",
+        "size_in_bytes": 860,
+        "sha256_in_prefix": "2d1166153954b4e48425491df2b9e801110c5c25a5d571367772dd58a94b73f4"
+      },
+      {
+        "_path": "lib/R/library/renv/doc/package-sources.Rmd",
+        "path_type": "hardlink",
+        "sha256": "5c08919a4dc0bbdc6aea240a31fd6f7607a98f1f8aa7e7d1dee3bd26fd2448d5",
+        "size_in_bytes": 9386,
+        "sha256_in_prefix": "5c08919a4dc0bbdc6aea240a31fd6f7607a98f1f8aa7e7d1dee3bd26fd2448d5"
+      },
+      {
+        "_path": "lib/R/library/renv/doc/package-sources.html",
+        "path_type": "hardlink",
+        "sha256": "c4472474c6690bf09094770fc41d301339c56aa0ba5ce94dfe0a46b74603411d",
+        "size_in_bytes": 20920,
+        "sha256_in_prefix": "c4472474c6690bf09094770fc41d301339c56aa0ba5ce94dfe0a46b74603411d"
+      },
+      {
+        "_path": "lib/R/library/renv/doc/packages.R",
+        "path_type": "hardlink",
+        "sha256": "2d048c12d933ae2f8a4abd648c2c497b9196900b95d8f8b726470480ebfcfd44",
+        "size_in_bytes": 159,
+        "sha256_in_prefix": "2d048c12d933ae2f8a4abd648c2c497b9196900b95d8f8b726470480ebfcfd44"
+      },
+      {
+        "_path": "lib/R/library/renv/doc/packages.Rmd",
+        "path_type": "hardlink",
+        "sha256": "c95bfbc76c4e8bdf2529c12ca217a57d7175bf43c5ef9cad6fa1da34c0026061",
+        "size_in_bytes": 4636,
+        "sha256_in_prefix": "c95bfbc76c4e8bdf2529c12ca217a57d7175bf43c5ef9cad6fa1da34c0026061"
+      },
+      {
+        "_path": "lib/R/library/renv/doc/packages.html",
+        "path_type": "hardlink",
+        "sha256": "4f5810b7324ea049a13d796ae0a40df4a0a083fa1f2f4130f5924725ea922c5f",
+        "size_in_bytes": 9863,
+        "sha256_in_prefix": "4f5810b7324ea049a13d796ae0a40df4a0a083fa1f2f4130f5924725ea922c5f"
+      },
+      {
+        "_path": "lib/R/library/renv/doc/packrat.R",
+        "path_type": "hardlink",
+        "sha256": "f9323117f3677492e2f97763f023fa13ba358ce4479ea70140195a6e65ecce6f",
+        "size_in_bytes": 239,
+        "sha256_in_prefix": "f9323117f3677492e2f97763f023fa13ba358ce4479ea70140195a6e65ecce6f"
+      },
+      {
+        "_path": "lib/R/library/renv/doc/packrat.Rmd",
+        "path_type": "hardlink",
+        "sha256": "37cc7930941feeb872c7fbf80d9370689644afd32a49580404a87fb37cebd7e8",
+        "size_in_bytes": 2296,
+        "sha256_in_prefix": "37cc7930941feeb872c7fbf80d9370689644afd32a49580404a87fb37cebd7e8"
+      },
+      {
+        "_path": "lib/R/library/renv/doc/packrat.html",
+        "path_type": "hardlink",
+        "sha256": "76b3ccf4a6370c934138ebdb351dd2799182d10b1b498136fe2be4243b6a7548",
+        "size_in_bytes": 10721,
+        "sha256_in_prefix": "76b3ccf4a6370c934138ebdb351dd2799182d10b1b498136fe2be4243b6a7548"
+      },
+      {
+        "_path": "lib/R/library/renv/doc/profiles.R",
+        "path_type": "hardlink",
+        "sha256": "206b932b4d3210fc65478b5d7d75ef7d12475d18be0c037f43d4e05e40e2de6a",
+        "size_in_bytes": 285,
+        "sha256_in_prefix": "206b932b4d3210fc65478b5d7d75ef7d12475d18be0c037f43d4e05e40e2de6a"
+      },
+      {
+        "_path": "lib/R/library/renv/doc/profiles.Rmd",
+        "path_type": "hardlink",
+        "sha256": "c13a696b3ae485e197f0925cc5694b739afb68d283d9e148f487dde3b3a0e53e",
+        "size_in_bytes": 3649,
+        "sha256_in_prefix": "c13a696b3ae485e197f0925cc5694b739afb68d283d9e148f487dde3b3a0e53e"
+      },
+      {
+        "_path": "lib/R/library/renv/doc/profiles.html",
+        "path_type": "hardlink",
+        "sha256": "6fde4cde3e89cf5d60a2466affb914e9d82e7d216a5f8ac7c1b65e6a6535786b",
+        "size_in_bytes": 12586,
+        "sha256_in_prefix": "6fde4cde3e89cf5d60a2466affb914e9d82e7d216a5f8ac7c1b65e6a6535786b"
+      },
+      {
+        "_path": "lib/R/library/renv/doc/python.R",
+        "path_type": "hardlink",
+        "sha256": "aa4815a0e40b4fcda0ff81b151bd8fc410ac3fb26580519cabd8bc32a8c326b2",
+        "size_in_bytes": 143,
+        "sha256_in_prefix": "aa4815a0e40b4fcda0ff81b151bd8fc410ac3fb26580519cabd8bc32a8c326b2"
+      },
+      {
+        "_path": "lib/R/library/renv/doc/python.Rmd",
+        "path_type": "hardlink",
+        "sha256": "e342b4d0e8a368c9c373d345b74b9a6aca0814286985b5c33b9c98869ab2070c",
+        "size_in_bytes": 2509,
+        "sha256_in_prefix": "e342b4d0e8a368c9c373d345b74b9a6aca0814286985b5c33b9c98869ab2070c"
+      },
+      {
+        "_path": "lib/R/library/renv/doc/python.html",
+        "path_type": "hardlink",
+        "sha256": "d6aafe3aa4d8f16ca031ef87e077670b9cca4e76bcd365683273ae63196ad8a6",
+        "size_in_bytes": 7506,
+        "sha256_in_prefix": "d6aafe3aa4d8f16ca031ef87e077670b9cca4e76bcd365683273ae63196ad8a6"
+      },
+      {
+        "_path": "lib/R/library/renv/doc/renv.R",
+        "path_type": "hardlink",
+        "sha256": "1d44072eb7052e677c8f77bb318f3fa62a6e817ff4282a03803c5a1898847ba8",
+        "size_in_bytes": 419,
+        "sha256_in_prefix": "1d44072eb7052e677c8f77bb318f3fa62a6e817ff4282a03803c5a1898847ba8"
+      },
+      {
+        "_path": "lib/R/library/renv/doc/renv.Rmd",
+        "path_type": "hardlink",
+        "sha256": "5dcb3203ac80a15cb7a1d0df0ada9f32d7471fdfe4ede0feb585d7a8a452381c",
+        "size_in_bytes": 14967,
+        "sha256_in_prefix": "5dcb3203ac80a15cb7a1d0df0ada9f32d7471fdfe4ede0feb585d7a8a452381c"
+      },
+      {
+        "_path": "lib/R/library/renv/doc/renv.html",
+        "path_type": "hardlink",
+        "sha256": "956f40ed9a9da40a3fdab20a11bce40b51f29427a0443d635ff8abfcf1514438",
+        "size_in_bytes": 74075,
+        "sha256_in_prefix": "956f40ed9a9da40a3fdab20a11bce40b51f29427a0443d635ff8abfcf1514438"
+      },
+      {
+        "_path": "lib/R/library/renv/doc/rsconnect.R",
+        "path_type": "hardlink",
+        "sha256": "aa4815a0e40b4fcda0ff81b151bd8fc410ac3fb26580519cabd8bc32a8c326b2",
+        "size_in_bytes": 143,
+        "sha256_in_prefix": "aa4815a0e40b4fcda0ff81b151bd8fc410ac3fb26580519cabd8bc32a8c326b2"
+      },
+      {
+        "_path": "lib/R/library/renv/doc/rsconnect.Rmd",
+        "path_type": "hardlink",
+        "sha256": "88878fe368330e58f5b7cdfe5e0a75a663b8ef83ec072debefd279d6e498a028",
+        "size_in_bytes": 2850,
+        "sha256_in_prefix": "88878fe368330e58f5b7cdfe5e0a75a663b8ef83ec072debefd279d6e498a028"
+      },
+      {
+        "_path": "lib/R/library/renv/doc/rsconnect.html",
+        "path_type": "hardlink",
+        "sha256": "3a14ad7872408f293d4fafeb973d54eed0e43c7af3bbbfb8c3cd7e7fc77101ef",
+        "size_in_bytes": 25316,
+        "sha256_in_prefix": "3a14ad7872408f293d4fafeb973d54eed0e43c7af3bbbfb8c3cd7e7fc77101ef"
+      },
+      {
+        "_path": "lib/R/library/renv/help/AnIndex",
+        "path_type": "hardlink",
+        "sha256": "5461d3e7dac1e8d227ce0ed6892298947bce6a6c94be07d40e92b6c99d1693d2",
+        "size_in_bytes": 938,
+        "sha256_in_prefix": "5461d3e7dac1e8d227ce0ed6892298947bce6a6c94be07d40e92b6c99d1693d2"
+      },
+      {
+        "_path": "lib/R/library/renv/help/aliases.rds",
+        "path_type": "hardlink",
+        "sha256": "f4299f499c92af2eb1a0877663ed4624b0289a59d1b96d15a07b1f98e3797b30",
+        "size_in_bytes": 444,
+        "sha256_in_prefix": "f4299f499c92af2eb1a0877663ed4624b0289a59d1b96d15a07b1f98e3797b30"
+      },
+      {
+        "_path": "lib/R/library/renv/help/figures/logo.svg",
+        "path_type": "hardlink",
+        "sha256": "940002ab651dd0fc2a8e3cf0b40730b8edd0e9c8c8b05c72cbefee6ebcc4b1f7",
+        "size_in_bytes": 72534,
+        "sha256_in_prefix": "940002ab651dd0fc2a8e3cf0b40730b8edd0e9c8c8b05c72cbefee6ebcc4b1f7"
+      },
+      {
+        "_path": "lib/R/library/renv/help/paths.rds",
+        "path_type": "hardlink",
+        "sha256": "955e1f7ba4fc0414672b45ec623fdfa2b0a32c1c4b49d2165bd371d2934879a4",
+        "size_in_bytes": 484,
+        "sha256_in_prefix": "955e1f7ba4fc0414672b45ec623fdfa2b0a32c1c4b49d2165bd371d2934879a4"
+      },
+      {
+        "_path": "lib/R/library/renv/help/renv.rdb",
+        "path_type": "hardlink",
+        "sha256": "9c690456637c2feb91e53e21b209254c4976010101702273bf6d0d5f12785b2d",
+        "size_in_bytes": 167635,
+        "sha256_in_prefix": "9c690456637c2feb91e53e21b209254c4976010101702273bf6d0d5f12785b2d"
+      },
+      {
+        "_path": "lib/R/library/renv/help/renv.rdx",
+        "path_type": "hardlink",
+        "sha256": "73cad4f7efe4f4fbbb9b6900d9fadbdf0cccdb3afd585e45e8ddbafe2dc4ade0",
+        "size_in_bytes": 1109,
+        "sha256_in_prefix": "73cad4f7efe4f4fbbb9b6900d9fadbdf0cccdb3afd585e45e8ddbafe2dc4ade0"
+      },
+      {
+        "_path": "lib/R/library/renv/html/00Index.html",
+        "path_type": "hardlink",
+        "sha256": "6ea26ed61411252871094fc9632430bc8e20c76fe3cd90ac9208170a0a134c54",
+        "size_in_bytes": 6244,
+        "sha256_in_prefix": "6ea26ed61411252871094fc9632430bc8e20c76fe3cd90ac9208170a0a134c54"
+      },
+      {
+        "_path": "lib/R/library/renv/html/R.css",
+        "path_type": "hardlink",
+        "sha256": "52144cf4c349f7f2cf131342f81bbc43c6514ba2274556815df88918fdeb189b",
+        "size_in_bytes": 1844,
+        "sha256_in_prefix": "52144cf4c349f7f2cf131342f81bbc43c6514ba2274556815df88918fdeb189b"
+      },
+      {
+        "_path": "lib/R/library/renv/repos/src/contrib/PACKAGES",
+        "path_type": "hardlink",
+        "sha256": "29e18c51c2d80feb0e8d0b9a195181289b4c1e8f95f658b4a99d87fefa2e8aaf",
+        "size_in_bytes": 351,
+        "sha256_in_prefix": "29e18c51c2d80feb0e8d0b9a195181289b4c1e8f95f658b4a99d87fefa2e8aaf"
+      },
+      {
+        "_path": "lib/R/library/renv/repos/src/contrib/PACKAGES.gz",
+        "path_type": "hardlink",
+        "sha256": "11824831b64c2a7bda36464f45cf9c5cc100c7d35dc9e59e4d96a10f8e510aa1",
+        "size_in_bytes": 275,
+        "sha256_in_prefix": "11824831b64c2a7bda36464f45cf9c5cc100c7d35dc9e59e4d96a10f8e510aa1"
+      },
+      {
+        "_path": "lib/R/library/renv/repos/src/contrib/PACKAGES.rds",
+        "path_type": "hardlink",
+        "sha256": "683359be4436f8bb753229f7176fa1ca2b4ce0572f4a7ce6043449297a25c235",
+        "size_in_bytes": 496,
+        "sha256_in_prefix": "683359be4436f8bb753229f7176fa1ca2b4ce0572f4a7ce6043449297a25c235"
+      },
+      {
+        "_path": "lib/R/library/renv/repos/src/contrib/renv_1.0.5.tar.gz",
+        "path_type": "hardlink",
+        "sha256": "fd82173266fd95b5e97fcd805f39a7d3939c46cbd2fb62a77bc4fc43b0cd336d",
+        "size_in_bytes": 519998,
+        "sha256_in_prefix": "fd82173266fd95b5e97fcd805f39a7d3939c46cbd2fb62a77bc4fc43b0cd336d"
+      },
+      {
+        "_path": "lib/R/library/renv/resources/WELCOME",
+        "path_type": "hardlink",
+        "sha256": "0cfed0a8c6c9cbb84362d18742b2635689a595199f85a66055bfe18626e29fb4",
+        "size_in_bytes": 1038,
+        "sha256_in_prefix": "0cfed0a8c6c9cbb84362d18742b2635689a595199f85a66055bfe18626e29fb4"
+      },
+      {
+        "_path": "lib/R/library/renv/resources/activate.R",
+        "path_type": "hardlink",
+        "sha256": "7d7797de8fc171e943528802a69afb8f0b8aff4d76ce1a55c73441aabab1ff37",
+        "size_in_bytes": 33686,
+        "sha256_in_prefix": "7d7797de8fc171e943528802a69afb8f0b8aff4d76ce1a55c73441aabab1ff37"
+      },
+      {
+        "_path": "lib/R/library/renv/resources/scripts-git-askpass.cmd",
+        "path_type": "hardlink",
+        "sha256": "ccf047086bf8468e642d804f5fc43e898226f68616530e4c916ae9d0086bc112",
+        "size_in_bytes": 373,
+        "sha256_in_prefix": "ccf047086bf8468e642d804f5fc43e898226f68616530e4c916ae9d0086bc112"
+      },
+      {
+        "_path": "lib/R/library/renv/resources/scripts-git-askpass.sh",
+        "path_type": "hardlink",
+        "sha256": "840c4d803928d967a2d6c7e35456effadb6c111575b958502c39dc6b44e4e969",
+        "size_in_bytes": 142,
+        "sha256_in_prefix": "840c4d803928d967a2d6c7e35456effadb6c111575b958502c39dc6b44e4e969"
+      },
+      {
+        "_path": "lib/R/library/renv/resources/vendor/renv.R",
+        "path_type": "hardlink",
+        "sha256": "f87655640202b2fdb1cb7a970dce9ccd82da9c6520e98716c958bcaa7d468b9a",
+        "size_in_bytes": 867,
+        "sha256_in_prefix": "f87655640202b2fdb1cb7a970dce9ccd82da9c6520e98716c958bcaa7d468b9a"
+      },
+      {
+        "_path": "lib/R/library/renv/resources/watchdog-process.R",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "lib/R/library/renv/rstudio/addins.dcf",
+        "path_type": "hardlink",
+        "sha256": "0cff23f0769f0ae3414fe3a967ff9bec1e6566d54e1ef04ef1121ea27f562686",
+        "size_in_bytes": 135,
+        "sha256_in_prefix": "0cff23f0769f0ae3414fe3a967ff9bec1e6566d54e1ef04ef1121ea27f562686"
+      }
+    ]
+  },
+  "link": {
+    "source": "/home/gpelouze/.conda/pkgs/r-renv-1.0.5-r43hc72bb7e_0",
+    "type": 1
+  },
+  "requested_specs": [
+    "r-renv=1.0.5"
+  ]
+}

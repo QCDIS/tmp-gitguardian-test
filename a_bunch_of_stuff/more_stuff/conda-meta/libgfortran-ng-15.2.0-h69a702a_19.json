@@ -1,0 +1,31 @@
+{
+  "name": "libgfortran-ng",
+  "version": "15.2.0",
+  "build": "h69a702a_19",
+  "build_number": 19,
+  "channel": "https://conda.anaconda.org/conda-forge/linux-64",
+  "subdir": "linux-64",
+  "fn": "libgfortran-ng-15.2.0-h69a702a_19.conda",
+  "md5": "35d07243abf828674d273aecd1dd537e",
+  "url": "https://conda.anaconda.org/conda-forge/linux-64/libgfortran-ng-15.2.0-h69a702a_19.conda",
+  "sha256": "9ca1d254a3e44e608abec6186b18d372cec21e5253e6da9750f4a8f4780ea0bb",
+  "depends": [
+    "libgfortran 15.2.0 h69a702a_19"
+  ],
+  "constrains": [],
+  "license": "GPL-3.0-only WITH GCC-exception-3.1",
+  "timestamp": 1778269220455,
+  "size": 27727,
+  "_requested_specs": [],
+  "package_tarball_full_path": "/home/gpelouze/.conda/pkgs/libgfortran-ng-15.2.0-h69a702a_19.conda",
+  "extracted_package_dir": "/home/gpelouze/.conda/pkgs/libgfortran-ng-15.2.0-h69a702a_19",
+  "files": [],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": []
+  },
+  "link": {
+    "source": "/home/gpelouze/.conda/pkgs/libgfortran-ng-15.2.0-h69a702a_19",
+    "type": 1
+  }
+}

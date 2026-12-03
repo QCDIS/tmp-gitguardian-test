@@ -1,0 +1,11 @@
+prefix=/home/gpelouze/.conda/envs/naavre-containerizer-service
+exec_prefix=/home/gpelouze/.conda/envs/naavre-containerizer-service
+libdir=/home/gpelouze/.conda/envs/naavre-containerizer-service/lib
+includedir=/home/gpelouze/.conda/envs/naavre-containerizer-service/include
+GSL_CBLAS_LIB=-lgslcblas
+
+Name: GSL
+Description: GNU Scientific Library
+Version: 2.7
+Libs: -L/home/gpelouze/.conda/envs/naavre-containerizer-service/lib -lgsl ${GSL_CBLAS_LIB} -lm -lcblas -lm
+Cflags: -I/home/gpelouze/.conda/envs/naavre-containerizer-service/include

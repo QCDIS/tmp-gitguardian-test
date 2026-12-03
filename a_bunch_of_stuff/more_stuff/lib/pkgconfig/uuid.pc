@@ -1,0 +1,11 @@
+prefix=/home/gpelouze/.conda/envs/naavre-containerizer-service
+exec_prefix=/home/gpelouze/.conda/envs/naavre-containerizer-service
+libdir=/home/gpelouze/.conda/envs/naavre-containerizer-service/lib
+includedir=/home/gpelouze/.conda/envs/naavre-containerizer-service/include
+
+Name: uuid
+Description: Universally unique id library
+Version: 2.42.1
+Cflags: -I${includedir}/uuid
+Libs.private:  -lpthread
+Libs: -L${libdir} -luuid

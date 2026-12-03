@@ -1,0 +1,396 @@
+{
+  "name": "sed",
+  "version": "4.10",
+  "build": "h19d0853_0",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/conda-forge/linux-64",
+  "subdir": "linux-64",
+  "fn": "sed-4.10-h19d0853_0.conda",
+  "md5": "e4a1ff2e59a5d9b38be71d15c93cf1bd",
+  "url": "https://conda.anaconda.org/conda-forge/linux-64/sed-4.10-h19d0853_0.conda",
+  "sha256": "b013d2085ce4ac01daec7b30472e9f3b6c2d69eb3a3a85a6cee3e01a3cb4f61a",
+  "depends": [
+    "__glibc >=2.17,<3.0.a0",
+    "libgcc >=14"
+  ],
+  "constrains": [],
+  "license": "GPL-3.0-only",
+  "timestamp": 1776859422619,
+  "size": 268482,
+  "_requested_specs": [],
+  "package_tarball_full_path": "/home/gpelouze/.conda/pkgs/sed-4.10-h19d0853_0.conda",
+  "extracted_package_dir": "/home/gpelouze/.conda/pkgs/sed-4.10-h19d0853_0",
+  "files": [
+    "bin/sed",
+    "share/info/sed.info",
+    "share/locale/af/LC_MESSAGES/sed.mo",
+    "share/locale/ar/LC_MESSAGES/sed.mo",
+    "share/locale/ast/LC_MESSAGES/sed.mo",
+    "share/locale/be/LC_MESSAGES/sed.mo",
+    "share/locale/bg/LC_MESSAGES/sed.mo",
+    "share/locale/ca/LC_MESSAGES/sed.mo",
+    "share/locale/cs/LC_MESSAGES/sed.mo",
+    "share/locale/da/LC_MESSAGES/sed.mo",
+    "share/locale/de/LC_MESSAGES/sed.mo",
+    "share/locale/el/LC_MESSAGES/sed.mo",
+    "share/locale/eo/LC_MESSAGES/sed.mo",
+    "share/locale/es/LC_MESSAGES/sed.mo",
+    "share/locale/et/LC_MESSAGES/sed.mo",
+    "share/locale/eu/LC_MESSAGES/sed.mo",
+    "share/locale/fi/LC_MESSAGES/sed.mo",
+    "share/locale/fr/LC_MESSAGES/sed.mo",
+    "share/locale/ga/LC_MESSAGES/sed.mo",
+    "share/locale/gl/LC_MESSAGES/sed.mo",
+    "share/locale/he/LC_MESSAGES/sed.mo",
+    "share/locale/hr/LC_MESSAGES/sed.mo",
+    "share/locale/hu/LC_MESSAGES/sed.mo",
+    "share/locale/id/LC_MESSAGES/sed.mo",
+    "share/locale/it/LC_MESSAGES/sed.mo",
+    "share/locale/ja/LC_MESSAGES/sed.mo",
+    "share/locale/ka/LC_MESSAGES/sed.mo",
+    "share/locale/ko/LC_MESSAGES/sed.mo",
+    "share/locale/nb/LC_MESSAGES/sed.mo",
+    "share/locale/nl/LC_MESSAGES/sed.mo",
+    "share/locale/pl/LC_MESSAGES/sed.mo",
+    "share/locale/pt/LC_MESSAGES/sed.mo",
+    "share/locale/pt_BR/LC_MESSAGES/sed.mo",
+    "share/locale/ro/LC_MESSAGES/sed.mo",
+    "share/locale/ru/LC_MESSAGES/sed.mo",
+    "share/locale/sk/LC_MESSAGES/sed.mo",
+    "share/locale/sl/LC_MESSAGES/sed.mo",
+    "share/locale/sr/LC_MESSAGES/sed.mo",
+    "share/locale/sv/LC_MESSAGES/sed.mo",
+    "share/locale/tr/LC_MESSAGES/sed.mo",
+    "share/locale/uk/LC_MESSAGES/sed.mo",
+    "share/locale/vi/LC_MESSAGES/sed.mo",
+    "share/locale/zh_CN/LC_MESSAGES/sed.mo",
+    "share/locale/zh_TW/LC_MESSAGES/sed.mo",
+    "share/man/man1/sed.1"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "bin/sed",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/sed_1776859225566/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho",
+        "file_mode": "binary",
+        "path_type": "hardlink",
+        "sha256": "8dd4fd2948a89c7ee4c70cfc6c582d18063a9803213635a70faedc6add3f1c33",
+        "size_in_bytes": 206648,
+        "sha256_in_prefix": "e294f634db54b5faae8054309055e9aa26bac318312194a329c1300c22685a5f"
+      },
+      {
+        "_path": "share/info/sed.info",
+        "path_type": "hardlink",
+        "sha256": "55dc988628bba1ba5901fe1724ccb726bda5d66b85b90779eb924205bf1d5705",
+        "size_in_bytes": 213236,
+        "sha256_in_prefix": "55dc988628bba1ba5901fe1724ccb726bda5d66b85b90779eb924205bf1d5705"
+      },
+      {
+        "_path": "share/locale/af/LC_MESSAGES/sed.mo",
+        "path_type": "hardlink",
+        "sha256": "b14a59d804fd8cca70ad995bf21b7daa478bcc5777b376cf1177acb972f6b09a",
+        "size_in_bytes": 1889,
+        "sha256_in_prefix": "b14a59d804fd8cca70ad995bf21b7daa478bcc5777b376cf1177acb972f6b09a"
+      },
+      {
+        "_path": "share/locale/ar/LC_MESSAGES/sed.mo",
+        "path_type": "hardlink",
+        "sha256": "13674286a0102d90980f2d01fc28ad01ca3343923c20c5ac104c54295ce28739",
+        "size_in_bytes": 14269,
+        "sha256_in_prefix": "13674286a0102d90980f2d01fc28ad01ca3343923c20c5ac104c54295ce28739"
+      },
+      {
+        "_path": "share/locale/ast/LC_MESSAGES/sed.mo",
+        "path_type": "hardlink",
+        "sha256": "cf5cecb0608a995da77ebcd027ac9c4bece19b7946e939d5ef193851700beb0a",
+        "size_in_bytes": 6390,
+        "sha256_in_prefix": "cf5cecb0608a995da77ebcd027ac9c4bece19b7946e939d5ef193851700beb0a"
+      },
+      {
+        "_path": "share/locale/be/LC_MESSAGES/sed.mo",
+        "path_type": "hardlink",
+        "sha256": "f912995549bc19c5bb894269b82a42fd70bb11138948280281a77dcfa4ba2509",
+        "size_in_bytes": 16231,
+        "sha256_in_prefix": "f912995549bc19c5bb894269b82a42fd70bb11138948280281a77dcfa4ba2509"
+      },
+      {
+        "_path": "share/locale/bg/LC_MESSAGES/sed.mo",
+        "path_type": "hardlink",
+        "sha256": "d5d225e0fa37559c4ba1bb2ab1726e6b159d89937794803ef1ffacb457e9cfed",
+        "size_in_bytes": 21010,
+        "sha256_in_prefix": "d5d225e0fa37559c4ba1bb2ab1726e6b159d89937794803ef1ffacb457e9cfed"
+      },
+      {
+        "_path": "share/locale/ca/LC_MESSAGES/sed.mo",
+        "path_type": "hardlink",
+        "sha256": "116ac7e95b20d15a0b4eabb5c1d41561373b86dacdfa669b4632aeee88991acd",
+        "size_in_bytes": 6300,
+        "sha256_in_prefix": "116ac7e95b20d15a0b4eabb5c1d41561373b86dacdfa669b4632aeee88991acd"
+      },
+      {
+        "_path": "share/locale/cs/LC_MESSAGES/sed.mo",
+        "path_type": "hardlink",
+        "sha256": "32cceb0ab1920ee337a987ea5e3c5850c2434e43e0dc9e8127184db4e205147b",
+        "size_in_bytes": 16848,
+        "sha256_in_prefix": "32cceb0ab1920ee337a987ea5e3c5850c2434e43e0dc9e8127184db4e205147b"
+      },
+      {
+        "_path": "share/locale/da/LC_MESSAGES/sed.mo",
+        "path_type": "hardlink",
+        "sha256": "8f90c044661996ce16ece125a47543208010ebbe1df3f67b506cf17788411b72",
+        "size_in_bytes": 12719,
+        "sha256_in_prefix": "8f90c044661996ce16ece125a47543208010ebbe1df3f67b506cf17788411b72"
+      },
+      {
+        "_path": "share/locale/de/LC_MESSAGES/sed.mo",
+        "path_type": "hardlink",
+        "sha256": "d5f9468d388b85851922adfacff1989d4fa1ccfe065bc704004e476d696f583d",
+        "size_in_bytes": 16990,
+        "sha256_in_prefix": "d5f9468d388b85851922adfacff1989d4fa1ccfe065bc704004e476d696f583d"
+      },
+      {
+        "_path": "share/locale/el/LC_MESSAGES/sed.mo",
+        "path_type": "hardlink",
+        "sha256": "30794d90387fbbae51cfd42da37e8efbc4c80d25b9906e6c26d1bfa2d0883a69",
+        "size_in_bytes": 8149,
+        "sha256_in_prefix": "30794d90387fbbae51cfd42da37e8efbc4c80d25b9906e6c26d1bfa2d0883a69"
+      },
+      {
+        "_path": "share/locale/eo/LC_MESSAGES/sed.mo",
+        "path_type": "hardlink",
+        "sha256": "eff903e96ce877dcfaa861a19d802b078cd3dfd10e7e0c2decf340b21f053f69",
+        "size_in_bytes": 13414,
+        "sha256_in_prefix": "eff903e96ce877dcfaa861a19d802b078cd3dfd10e7e0c2decf340b21f053f69"
+      },
+      {
+        "_path": "share/locale/es/LC_MESSAGES/sed.mo",
+        "path_type": "hardlink",
+        "sha256": "e08dae778dc03f42feb239c1649d67bd876d99d389ed22ff9526cf069e1b3ece",
+        "size_in_bytes": 13956,
+        "sha256_in_prefix": "e08dae778dc03f42feb239c1649d67bd876d99d389ed22ff9526cf069e1b3ece"
+      },
+      {
+        "_path": "share/locale/et/LC_MESSAGES/sed.mo",
+        "path_type": "hardlink",
+        "sha256": "93b3e1a00548d3a33c7275d9e8bc1b75b6199ce7fe6a0ced4503fb86e8409509",
+        "size_in_bytes": 15545,
+        "sha256_in_prefix": "93b3e1a00548d3a33c7275d9e8bc1b75b6199ce7fe6a0ced4503fb86e8409509"
+      },
+      {
+        "_path": "share/locale/eu/LC_MESSAGES/sed.mo",
+        "path_type": "hardlink",
+        "sha256": "c975431e420fd02c4f46c249ed40d71b1e9f4acc2b0e059b2c7e293864ee93f8",
+        "size_in_bytes": 1136,
+        "sha256_in_prefix": "c975431e420fd02c4f46c249ed40d71b1e9f4acc2b0e059b2c7e293864ee93f8"
+      },
+      {
+        "_path": "share/locale/fi/LC_MESSAGES/sed.mo",
+        "path_type": "hardlink",
+        "sha256": "d3da898248481600584b26b751a23a3c59286b2f6db848d9bacaec82eccd4de9",
+        "size_in_bytes": 13342,
+        "sha256_in_prefix": "d3da898248481600584b26b751a23a3c59286b2f6db848d9bacaec82eccd4de9"
+      },
+      {
+        "_path": "share/locale/fr/LC_MESSAGES/sed.mo",
+        "path_type": "hardlink",
+        "sha256": "478609a8bf4ad45c4a6b748035743e569f97ee9ab0037e2a2703eeed5731c0d3",
+        "size_in_bytes": 17294,
+        "sha256_in_prefix": "478609a8bf4ad45c4a6b748035743e569f97ee9ab0037e2a2703eeed5731c0d3"
+      },
+      {
+        "_path": "share/locale/ga/LC_MESSAGES/sed.mo",
+        "path_type": "hardlink",
+        "sha256": "3e9f0338a33f44ad8be9aed4c81a0bf7ac2266eebc99f257b96fdf17be700db7",
+        "size_in_bytes": 11570,
+        "sha256_in_prefix": "3e9f0338a33f44ad8be9aed4c81a0bf7ac2266eebc99f257b96fdf17be700db7"
+      },
+      {
+        "_path": "share/locale/gl/LC_MESSAGES/sed.mo",
+        "path_type": "hardlink",
+        "sha256": "94d7d0ea624c9bf018d3e5005f9904a845bd1af22034ec4afb73ab6d584716fa",
+        "size_in_bytes": 13124,
+        "sha256_in_prefix": "94d7d0ea624c9bf018d3e5005f9904a845bd1af22034ec4afb73ab6d584716fa"
+      },
+      {
+        "_path": "share/locale/he/LC_MESSAGES/sed.mo",
+        "path_type": "hardlink",
+        "sha256": "e25e38c7946209032ae1a2d75cdf4da26f3d375a3e441442f7620c028d34e654",
+        "size_in_bytes": 690,
+        "sha256_in_prefix": "e25e38c7946209032ae1a2d75cdf4da26f3d375a3e441442f7620c028d34e654"
+      },
+      {
+        "_path": "share/locale/hr/LC_MESSAGES/sed.mo",
+        "path_type": "hardlink",
+        "sha256": "f6fa06411b51e7775a33a76af800944ce4b141198b376d9ebbbb7d04d8e74fa3",
+        "size_in_bytes": 16588,
+        "sha256_in_prefix": "f6fa06411b51e7775a33a76af800944ce4b141198b376d9ebbbb7d04d8e74fa3"
+      },
+      {
+        "_path": "share/locale/hu/LC_MESSAGES/sed.mo",
+        "path_type": "hardlink",
+        "sha256": "127af83bace00fcce27fbb926673bf1c0bb1b6f89cc9ea6836e9e797e427ae6c",
+        "size_in_bytes": 10627,
+        "sha256_in_prefix": "127af83bace00fcce27fbb926673bf1c0bb1b6f89cc9ea6836e9e797e427ae6c"
+      },
+      {
+        "_path": "share/locale/id/LC_MESSAGES/sed.mo",
+        "path_type": "hardlink",
+        "sha256": "274911c6b6f4bbd393a624022d99d6173465a93d642973b5755579eb935ff829",
+        "size_in_bytes": 16246,
+        "sha256_in_prefix": "274911c6b6f4bbd393a624022d99d6173465a93d642973b5755579eb935ff829"
+      },
+      {
+        "_path": "share/locale/it/LC_MESSAGES/sed.mo",
+        "path_type": "hardlink",
+        "sha256": "dc0807d359706f8d9c4a9af0d911cb317b1af0b8e65efa2b5b52085f73be1cfa",
+        "size_in_bytes": 13087,
+        "sha256_in_prefix": "dc0807d359706f8d9c4a9af0d911cb317b1af0b8e65efa2b5b52085f73be1cfa"
+      },
+      {
+        "_path": "share/locale/ja/LC_MESSAGES/sed.mo",
+        "path_type": "hardlink",
+        "sha256": "ce63a8446591931a40da7311dd30184e1af61e7a9ca36b2083c57bf2101b5352",
+        "size_in_bytes": 8721,
+        "sha256_in_prefix": "ce63a8446591931a40da7311dd30184e1af61e7a9ca36b2083c57bf2101b5352"
+      },
+      {
+        "_path": "share/locale/ka/LC_MESSAGES/sed.mo",
+        "path_type": "hardlink",
+        "sha256": "303e031f08e885502208b80b25ba3674c084d01ef3b71e0cb93f996b3df5a357",
+        "size_in_bytes": 19336,
+        "sha256_in_prefix": "303e031f08e885502208b80b25ba3674c084d01ef3b71e0cb93f996b3df5a357"
+      },
+      {
+        "_path": "share/locale/ko/LC_MESSAGES/sed.mo",
+        "path_type": "hardlink",
+        "sha256": "973ec7e0f2da5e67e4176a04f3f65fed19cf1c5d84c3866c4fdc0908c7600363",
+        "size_in_bytes": 17473,
+        "sha256_in_prefix": "973ec7e0f2da5e67e4176a04f3f65fed19cf1c5d84c3866c4fdc0908c7600363"
+      },
+      {
+        "_path": "share/locale/nb/LC_MESSAGES/sed.mo",
+        "path_type": "hardlink",
+        "sha256": "d762f07b54a22409f679a18c2239ccef51a9d0f8dd12cfef6748e289f1b61343",
+        "size_in_bytes": 15907,
+        "sha256_in_prefix": "d762f07b54a22409f679a18c2239ccef51a9d0f8dd12cfef6748e289f1b61343"
+      },
+      {
+        "_path": "share/locale/nl/LC_MESSAGES/sed.mo",
+        "path_type": "hardlink",
+        "sha256": "7bbb25d38f6f86e4c49f25ba31ea6a404736533819a93c2fd5eb67a064fb4205",
+        "size_in_bytes": 16594,
+        "sha256_in_prefix": "7bbb25d38f6f86e4c49f25ba31ea6a404736533819a93c2fd5eb67a064fb4205"
+      },
+      {
+        "_path": "share/locale/pl/LC_MESSAGES/sed.mo",
+        "path_type": "hardlink",
+        "sha256": "0d71959e000c88876678ee5d75e7e9c389ed3e8df1884b53180940c1e740c7be",
+        "size_in_bytes": 17065,
+        "sha256_in_prefix": "0d71959e000c88876678ee5d75e7e9c389ed3e8df1884b53180940c1e740c7be"
+      },
+      {
+        "_path": "share/locale/pt/LC_MESSAGES/sed.mo",
+        "path_type": "hardlink",
+        "sha256": "0cbb0f59cd4abde6530123f3d0d0157b2a29e9b012d74d61a640083463421c7d",
+        "size_in_bytes": 16168,
+        "sha256_in_prefix": "0cbb0f59cd4abde6530123f3d0d0157b2a29e9b012d74d61a640083463421c7d"
+      },
+      {
+        "_path": "share/locale/pt_BR/LC_MESSAGES/sed.mo",
+        "path_type": "hardlink",
+        "sha256": "20d189df22da5a8ea6c57c33e04501aae6b0cedd5cf4ae541e136142d13e86a3",
+        "size_in_bytes": 13923,
+        "sha256_in_prefix": "20d189df22da5a8ea6c57c33e04501aae6b0cedd5cf4ae541e136142d13e86a3"
+      },
+      {
+        "_path": "share/locale/ro/LC_MESSAGES/sed.mo",
+        "path_type": "hardlink",
+        "sha256": "e1aa87efbeafe80f996381602108c57df805290ea77d77d3b9ca555a75fc8580",
+        "size_in_bytes": 17622,
+        "sha256_in_prefix": "e1aa87efbeafe80f996381602108c57df805290ea77d77d3b9ca555a75fc8580"
+      },
+      {
+        "_path": "share/locale/ru/LC_MESSAGES/sed.mo",
+        "path_type": "hardlink",
+        "sha256": "5875d9626a1871e796025788a8fc6001edf1fccc7cefa177804320e0a1f7bd38",
+        "size_in_bytes": 17640,
+        "sha256_in_prefix": "5875d9626a1871e796025788a8fc6001edf1fccc7cefa177804320e0a1f7bd38"
+      },
+      {
+        "_path": "share/locale/sk/LC_MESSAGES/sed.mo",
+        "path_type": "hardlink",
+        "sha256": "8967fc01cf7f999f5bb898dff9cc28365070c12acb92de7f2b3f830abab91008",
+        "size_in_bytes": 16807,
+        "sha256_in_prefix": "8967fc01cf7f999f5bb898dff9cc28365070c12acb92de7f2b3f830abab91008"
+      },
+      {
+        "_path": "share/locale/sl/LC_MESSAGES/sed.mo",
+        "path_type": "hardlink",
+        "sha256": "0f3a988053adb3b1b2daa13decf98ab715c2be0b0e5a850580ab9bd6ca242f33",
+        "size_in_bytes": 6067,
+        "sha256_in_prefix": "0f3a988053adb3b1b2daa13decf98ab715c2be0b0e5a850580ab9bd6ca242f33"
+      },
+      {
+        "_path": "share/locale/sr/LC_MESSAGES/sed.mo",
+        "path_type": "hardlink",
+        "sha256": "20c52d8029cd6485afec6efea782aa8a71690dea3cb312122c7c24b1dff62d7c",
+        "size_in_bytes": 16700,
+        "sha256_in_prefix": "20c52d8029cd6485afec6efea782aa8a71690dea3cb312122c7c24b1dff62d7c"
+      },
+      {
+        "_path": "share/locale/sv/LC_MESSAGES/sed.mo",
+        "path_type": "hardlink",
+        "sha256": "4a9955878a4c968c74cf59597784b76763818f74e2b3431d909bab08c80e4f3b",
+        "size_in_bytes": 16264,
+        "sha256_in_prefix": "4a9955878a4c968c74cf59597784b76763818f74e2b3431d909bab08c80e4f3b"
+      },
+      {
+        "_path": "share/locale/tr/LC_MESSAGES/sed.mo",
+        "path_type": "hardlink",
+        "sha256": "b66f65d32632ddb6c51a60a7a61bc3180b25f099d94571013778f10c8210c589",
+        "size_in_bytes": 12784,
+        "sha256_in_prefix": "b66f65d32632ddb6c51a60a7a61bc3180b25f099d94571013778f10c8210c589"
+      },
+      {
+        "_path": "share/locale/uk/LC_MESSAGES/sed.mo",
+        "path_type": "hardlink",
+        "sha256": "5b780866b0bd2332df10bb8deac7097ce626fe8ce49bf75eed95dd0e21e9cd94",
+        "size_in_bytes": 21105,
+        "sha256_in_prefix": "5b780866b0bd2332df10bb8deac7097ce626fe8ce49bf75eed95dd0e21e9cd94"
+      },
+      {
+        "_path": "share/locale/vi/LC_MESSAGES/sed.mo",
+        "path_type": "hardlink",
+        "sha256": "d797537d3f789f5a5825535f68d0869a84518b22a7565d81bda9f978b21625c4",
+        "size_in_bytes": 14526,
+        "sha256_in_prefix": "d797537d3f789f5a5825535f68d0869a84518b22a7565d81bda9f978b21625c4"
+      },
+      {
+        "_path": "share/locale/zh_CN/LC_MESSAGES/sed.mo",
+        "path_type": "hardlink",
+        "sha256": "9b4e195feea4e88027bfdea71f0062b617816cb07ddad5a98c3438c246156c6f",
+        "size_in_bytes": 13074,
+        "sha256_in_prefix": "9b4e195feea4e88027bfdea71f0062b617816cb07ddad5a98c3438c246156c6f"
+      },
+      {
+        "_path": "share/locale/zh_TW/LC_MESSAGES/sed.mo",
+        "path_type": "hardlink",
+        "sha256": "6ef9dbaf66060f5e9cc03e0f8755422499b354f5ef1933e2c127dd2cb94e8155",
+        "size_in_bytes": 13012,
+        "sha256_in_prefix": "6ef9dbaf66060f5e9cc03e0f8755422499b354f5ef1933e2c127dd2cb94e8155"
+      },
+      {
+        "_path": "share/man/man1/sed.1",
+        "path_type": "hardlink",
+        "sha256": "51a705d1a374a02382c6c6466bee1bb58bc0dbb0413acd10548ca08c348c2856",
+        "size_in_bytes": 10467,
+        "sha256_in_prefix": "51a705d1a374a02382c6c6466bee1bb58bc0dbb0413acd10548ca08c348c2856"
+      }
+    ]
+  },
+  "link": {
+    "source": "/home/gpelouze/.conda/pkgs/sed-4.10-h19d0853_0",
+    "type": 1
+  }
+}

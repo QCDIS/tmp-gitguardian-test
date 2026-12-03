@@ -1,0 +1,220 @@
+{
+  "name": "r-getopt",
+  "version": "1.20.4",
+  "build": "r43h6115d3f_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/r/noarch",
+  "subdir": "noarch",
+  "fn": "r-getopt-1.20.4-r43h6115d3f_0.conda",
+  "md5": "c46c9f2a0e7f9ad6c534ec70c757e943",
+  "url": "https://repo.anaconda.com/pkgs/r/noarch/r-getopt-1.20.4-r43h6115d3f_0.conda",
+  "sha256": "845dfa4822677f9612b75442355c92af94a4b8ca886aef2565494aee704a369d",
+  "depends": [
+    "r-base >=4.3,<4.4.0a0",
+    "_r-mutex 1.* anacondar_1"
+  ],
+  "constrains": [],
+  "noarch": "generic",
+  "license": "GPL-2",
+  "package_type": "noarch_generic",
+  "timestamp": 1697653348841,
+  "size": 49066,
+  "_requested_specs": [],
+  "package_tarball_full_path": "/home/gpelouze/.conda/pkgs/r-getopt-1.20.4-r43h6115d3f_0.conda",
+  "extracted_package_dir": "/home/gpelouze/.conda/pkgs/r-getopt-1.20.4-r43h6115d3f_0",
+  "files": [
+    "lib/R/library/getopt/DESCRIPTION",
+    "lib/R/library/getopt/INDEX",
+    "lib/R/library/getopt/Meta/Rd.rds",
+    "lib/R/library/getopt/Meta/features.rds",
+    "lib/R/library/getopt/Meta/hsearch.rds",
+    "lib/R/library/getopt/Meta/links.rds",
+    "lib/R/library/getopt/Meta/nsInfo.rds",
+    "lib/R/library/getopt/Meta/package.rds",
+    "lib/R/library/getopt/NAMESPACE",
+    "lib/R/library/getopt/NEWS.md",
+    "lib/R/library/getopt/R/getopt",
+    "lib/R/library/getopt/R/getopt.rdb",
+    "lib/R/library/getopt/R/getopt.rdx",
+    "lib/R/library/getopt/exec/example.R",
+    "lib/R/library/getopt/help/AnIndex",
+    "lib/R/library/getopt/help/aliases.rds",
+    "lib/R/library/getopt/help/figures/logo.png",
+    "lib/R/library/getopt/help/figures/logo.svg",
+    "lib/R/library/getopt/help/getopt.rdb",
+    "lib/R/library/getopt/help/getopt.rdx",
+    "lib/R/library/getopt/help/paths.rds",
+    "lib/R/library/getopt/html/00Index.html",
+    "lib/R/library/getopt/html/R.css"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "lib/R/library/getopt/DESCRIPTION",
+        "path_type": "hardlink",
+        "sha256": "3ad0cb8e1e2cab0f89581b16398d64268790141018e74fbeaee347ac1495d48b",
+        "size_in_bytes": 1297,
+        "sha256_in_prefix": "3ad0cb8e1e2cab0f89581b16398d64268790141018e74fbeaee347ac1495d48b"
+      },
+      {
+        "_path": "lib/R/library/getopt/INDEX",
+        "path_type": "hardlink",
+        "sha256": "5f91958a0eb2cb56fb082ed544ef8564b8dcdc06263b4f9aab213cb1d365faae",
+        "size_in_bytes": 167,
+        "sha256_in_prefix": "5f91958a0eb2cb56fb082ed544ef8564b8dcdc06263b4f9aab213cb1d365faae"
+      },
+      {
+        "_path": "lib/R/library/getopt/Meta/Rd.rds",
+        "path_type": "hardlink",
+        "sha256": "a625319edd579ed81f583876d82e0a130e00abe03feab2818e2d7ad258f8bc8a",
+        "size_in_bytes": 338,
+        "sha256_in_prefix": "a625319edd579ed81f583876d82e0a130e00abe03feab2818e2d7ad258f8bc8a"
+      },
+      {
+        "_path": "lib/R/library/getopt/Meta/features.rds",
+        "path_type": "hardlink",
+        "sha256": "fa2a2705172e265b9c3191d7b068d3b61f901998bd4d49ffdabae552adab54b9",
+        "size_in_bytes": 123,
+        "sha256_in_prefix": "fa2a2705172e265b9c3191d7b068d3b61f901998bd4d49ffdabae552adab54b9"
+      },
+      {
+        "_path": "lib/R/library/getopt/Meta/hsearch.rds",
+        "path_type": "hardlink",
+        "sha256": "5ef2a5a48bdcb5a686637a619d2c943deecbbc331ed284c22f4884de347e96d6",
+        "size_in_bytes": 372,
+        "sha256_in_prefix": "5ef2a5a48bdcb5a686637a619d2c943deecbbc331ed284c22f4884de347e96d6"
+      },
+      {
+        "_path": "lib/R/library/getopt/Meta/links.rds",
+        "path_type": "hardlink",
+        "sha256": "4a56a422ba39fc4f119eef9eb3127617d071808766f327439dd1174c970efba9",
+        "size_in_bytes": 157,
+        "sha256_in_prefix": "4a56a422ba39fc4f119eef9eb3127617d071808766f327439dd1174c970efba9"
+      },
+      {
+        "_path": "lib/R/library/getopt/Meta/nsInfo.rds",
+        "path_type": "hardlink",
+        "sha256": "bab2c50f6fb55960ae1303ef6be06cb7ff8578a8a1d492b626d63a75f7aa1e3e",
+        "size_in_bytes": 230,
+        "sha256_in_prefix": "bab2c50f6fb55960ae1303ef6be06cb7ff8578a8a1d492b626d63a75f7aa1e3e"
+      },
+      {
+        "_path": "lib/R/library/getopt/Meta/package.rds",
+        "path_type": "hardlink",
+        "sha256": "e9f519dd08f5a43c709b4e00a57afdd9321cade42f59f04efb33ac4c4e9957da",
+        "size_in_bytes": 1068,
+        "sha256_in_prefix": "e9f519dd08f5a43c709b4e00a57afdd9321cade42f59f04efb33ac4c4e9957da"
+      },
+      {
+        "_path": "lib/R/library/getopt/NAMESPACE",
+        "path_type": "hardlink",
+        "sha256": "3579b9bfe9b5adf9f05b1d52e75ff581bce55e49acc819be82a923687efb4508",
+        "size_in_bytes": 122,
+        "sha256_in_prefix": "3579b9bfe9b5adf9f05b1d52e75ff581bce55e49acc819be82a923687efb4508"
+      },
+      {
+        "_path": "lib/R/library/getopt/NEWS.md",
+        "path_type": "hardlink",
+        "sha256": "0730beda97987ea6d5e53176245cf0ff3a5743711310272ee6fdb1582aa86a8b",
+        "size_in_bytes": 1900,
+        "sha256_in_prefix": "0730beda97987ea6d5e53176245cf0ff3a5743711310272ee6fdb1582aa86a8b"
+      },
+      {
+        "_path": "lib/R/library/getopt/R/getopt",
+        "path_type": "hardlink",
+        "sha256": "570ca456b280cdeb201ef5ebdf22dc8f80092e2c0c68e33c7f73340e420f3759",
+        "size_in_bytes": 1058,
+        "sha256_in_prefix": "570ca456b280cdeb201ef5ebdf22dc8f80092e2c0c68e33c7f73340e420f3759"
+      },
+      {
+        "_path": "lib/R/library/getopt/R/getopt.rdb",
+        "path_type": "hardlink",
+        "sha256": "d022aa8f1f00a01c53f44dc146fa41170f284e49dd1ee3e64f6506472800eafb",
+        "size_in_bytes": 15158,
+        "sha256_in_prefix": "d022aa8f1f00a01c53f44dc146fa41170f284e49dd1ee3e64f6506472800eafb"
+      },
+      {
+        "_path": "lib/R/library/getopt/R/getopt.rdx",
+        "path_type": "hardlink",
+        "sha256": "8b5ce946bbb94891708aab8e1aff0a5b3dcc86a8b7544daeb424a8480acce423",
+        "size_in_bytes": 293,
+        "sha256_in_prefix": "8b5ce946bbb94891708aab8e1aff0a5b3dcc86a8b7544daeb424a8480acce423"
+      },
+      {
+        "_path": "lib/R/library/getopt/exec/example.R",
+        "path_type": "hardlink",
+        "sha256": "8c48c3520852c6fe656fefbf9864cce98163491f9bb7039e54cfa807f965740b",
+        "size_in_bytes": 1121,
+        "sha256_in_prefix": "8c48c3520852c6fe656fefbf9864cce98163491f9bb7039e54cfa807f965740b"
+      },
+      {
+        "_path": "lib/R/library/getopt/help/AnIndex",
+        "path_type": "hardlink",
+        "sha256": "686dbbe38fcf3e094912960c84c44386b191282d532f57e221f5589610970ba4",
+        "size_in_bytes": 98,
+        "sha256_in_prefix": "686dbbe38fcf3e094912960c84c44386b191282d532f57e221f5589610970ba4"
+      },
+      {
+        "_path": "lib/R/library/getopt/help/aliases.rds",
+        "path_type": "hardlink",
+        "sha256": "233b96bbf012e0a0e91fcdeda49e07682a7b96ee0327e30786e3a059b6e6b430",
+        "size_in_bytes": 125,
+        "sha256_in_prefix": "233b96bbf012e0a0e91fcdeda49e07682a7b96ee0327e30786e3a059b6e6b430"
+      },
+      {
+        "_path": "lib/R/library/getopt/help/figures/logo.png",
+        "path_type": "hardlink",
+        "sha256": "25623ef1504ef0dab47a51b3cfbf457d3cae3ff08cfc13268dc55cba29007f83",
+        "size_in_bytes": 1020,
+        "sha256_in_prefix": "25623ef1504ef0dab47a51b3cfbf457d3cae3ff08cfc13268dc55cba29007f83"
+      },
+      {
+        "_path": "lib/R/library/getopt/help/figures/logo.svg",
+        "path_type": "hardlink",
+        "sha256": "a97816717516ee4f888dc3f3236704fea9656ea1cd1552fad9a2ccef8d38a95f",
+        "size_in_bytes": 1663,
+        "sha256_in_prefix": "a97816717516ee4f888dc3f3236704fea9656ea1cd1552fad9a2ccef8d38a95f"
+      },
+      {
+        "_path": "lib/R/library/getopt/help/getopt.rdb",
+        "path_type": "hardlink",
+        "sha256": "f9c4085754217f23296069d721397f2f50b72b0eacadf293d34efa72eb73b39d",
+        "size_in_bytes": 11330,
+        "sha256_in_prefix": "f9c4085754217f23296069d721397f2f50b72b0eacadf293d34efa72eb73b39d"
+      },
+      {
+        "_path": "lib/R/library/getopt/help/getopt.rdx",
+        "path_type": "hardlink",
+        "sha256": "40be8e0c27383d037d8ce5326e46b29eb594adce5e0afbed5b1988c8ffec228b",
+        "size_in_bytes": 221,
+        "sha256_in_prefix": "40be8e0c27383d037d8ce5326e46b29eb594adce5e0afbed5b1988c8ffec228b"
+      },
+      {
+        "_path": "lib/R/library/getopt/help/paths.rds",
+        "path_type": "hardlink",
+        "sha256": "bdcf5373d851ac795bd16cec65e27ce5cedf9edc24b59431307ee5e6c4f19421",
+        "size_in_bytes": 167,
+        "sha256_in_prefix": "bdcf5373d851ac795bd16cec65e27ce5cedf9edc24b59431307ee5e6c4f19421"
+      },
+      {
+        "_path": "lib/R/library/getopt/html/00Index.html",
+        "path_type": "hardlink",
+        "sha256": "258af12969c3838e2cfaa236e077e27b4de4990143dc6682bf40319517d27633",
+        "size_in_bytes": 1446,
+        "sha256_in_prefix": "258af12969c3838e2cfaa236e077e27b4de4990143dc6682bf40319517d27633"
+      },
+      {
+        "_path": "lib/R/library/getopt/html/R.css",
+        "path_type": "hardlink",
+        "sha256": "52144cf4c349f7f2cf131342f81bbc43c6514ba2274556815df88918fdeb189b",
+        "size_in_bytes": 1844,
+        "sha256_in_prefix": "52144cf4c349f7f2cf131342f81bbc43c6514ba2274556815df88918fdeb189b"
+      }
+    ]
+  },
+  "link": {
+    "source": "/home/gpelouze/.conda/pkgs/r-getopt-1.20.4-r43h6115d3f_0",
+    "type": 1
+  }
+}

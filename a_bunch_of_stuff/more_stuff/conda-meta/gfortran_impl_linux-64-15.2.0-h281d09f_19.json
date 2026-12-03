@@ -1,0 +1,123 @@
+{
+  "name": "gfortran_impl_linux-64",
+  "version": "15.2.0",
+  "build": "h281d09f_19",
+  "build_number": 19,
+  "channel": "https://conda.anaconda.org/conda-forge/linux-64",
+  "subdir": "linux-64",
+  "fn": "gfortran_impl_linux-64-15.2.0-h281d09f_19.conda",
+  "md5": "5d4fdb7935b8aa1cdb2e22ef8958101e",
+  "url": "https://conda.anaconda.org/conda-forge/linux-64/gfortran_impl_linux-64-15.2.0-h281d09f_19.conda",
+  "sha256": "2f6a962bfcb74b8262dc0af5cf0716acbd96f769a0443dd231d1041c222b0ca6",
+  "depends": [
+    "gcc_impl_linux-64 >=15.2.0",
+    "libgcc >=15.2.0",
+    "libgfortran5 >=15.2.0",
+    "libstdcxx >=15.2.0",
+    "sysroot_linux-64"
+  ],
+  "constrains": [],
+  "license": "GPL-3.0-only WITH GCC-exception-3.1",
+  "timestamp": 1778269291096,
+  "size": 20041854,
+  "_requested_specs": [],
+  "package_tarball_full_path": "/home/gpelouze/.conda/pkgs/gfortran_impl_linux-64-15.2.0-h281d09f_19.conda",
+  "extracted_package_dir": "/home/gpelouze/.conda/pkgs/gfortran_impl_linux-64-15.2.0-h281d09f_19",
+  "files": [
+    "bin/x86_64-conda-linux-gnu-f95",
+    "bin/x86_64-conda-linux-gnu-gfortran",
+    "lib/gcc/x86_64-conda-linux-gnu/15.2.0/finclude/ieee_arithmetic.mod",
+    "lib/gcc/x86_64-conda-linux-gnu/15.2.0/finclude/ieee_exceptions.mod",
+    "lib/gcc/x86_64-conda-linux-gnu/15.2.0/finclude/ieee_features.mod",
+    "lib/gcc/x86_64-conda-linux-gnu/15.2.0/include/ISO_Fortran_binding.h",
+    "lib/gcc/x86_64-conda-linux-gnu/15.2.0/libgfortran.a",
+    "lib/gcc/x86_64-conda-linux-gnu/15.2.0/libgfortran.so",
+    "lib/gcc/x86_64-conda-linux-gnu/15.2.0/libgfortran.spec",
+    "libexec/gcc/x86_64-conda-linux-gnu/15.2.0/f951",
+    "share/licenses/gcc-fortran/RUNTIME.LIBRARY.EXCEPTION"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "bin/x86_64-conda-linux-gnu-f95",
+        "path_type": "softlink",
+        "sha256": "c557c5e76593f7e37371fb486d00c2b3e9590b4e66c2aa746b842896920cbff5",
+        "size_in_bytes": 2140376
+      },
+      {
+        "_path": "bin/x86_64-conda-linux-gnu-gfortran",
+        "path_type": "hardlink",
+        "sha256": "c557c5e76593f7e37371fb486d00c2b3e9590b4e66c2aa746b842896920cbff5",
+        "size_in_bytes": 2140376,
+        "sha256_in_prefix": "c557c5e76593f7e37371fb486d00c2b3e9590b4e66c2aa746b842896920cbff5"
+      },
+      {
+        "_path": "lib/gcc/x86_64-conda-linux-gnu/15.2.0/finclude/ieee_arithmetic.mod",
+        "path_type": "hardlink",
+        "sha256": "b90bd5314bcbf2a2615904e114e9c98bdc5a10832a8bf699ac06a50b70a15403",
+        "size_in_bytes": 13485,
+        "sha256_in_prefix": "b90bd5314bcbf2a2615904e114e9c98bdc5a10832a8bf699ac06a50b70a15403"
+      },
+      {
+        "_path": "lib/gcc/x86_64-conda-linux-gnu/15.2.0/finclude/ieee_exceptions.mod",
+        "path_type": "hardlink",
+        "sha256": "abc370de3750782ff730917733790075517de6e938cc36a8a53898dc5a3ce449",
+        "size_in_bytes": 2319,
+        "sha256_in_prefix": "abc370de3750782ff730917733790075517de6e938cc36a8a53898dc5a3ce449"
+      },
+      {
+        "_path": "lib/gcc/x86_64-conda-linux-gnu/15.2.0/finclude/ieee_features.mod",
+        "path_type": "hardlink",
+        "sha256": "4533e752a44126b1e4a5bcfc6d0bd3d4be89d52f0a835f5f6ba962d154d33079",
+        "size_in_bytes": 1060,
+        "sha256_in_prefix": "4533e752a44126b1e4a5bcfc6d0bd3d4be89d52f0a835f5f6ba962d154d33079"
+      },
+      {
+        "_path": "lib/gcc/x86_64-conda-linux-gnu/15.2.0/include/ISO_Fortran_binding.h",
+        "path_type": "hardlink",
+        "sha256": "5388a68f69c53cafbee77072ef6d2eef3c962782328dc69d9213baef15efd15e",
+        "size_in_bytes": 13156,
+        "sha256_in_prefix": "5388a68f69c53cafbee77072ef6d2eef3c962782328dc69d9213baef15efd15e"
+      },
+      {
+        "_path": "lib/gcc/x86_64-conda-linux-gnu/15.2.0/libgfortran.a",
+        "path_type": "hardlink",
+        "sha256": "c92eb574f375666c3ffc86cd499d30a26041b554d905c4c5790ad80f828dbbd3",
+        "size_in_bytes": 16589242,
+        "sha256_in_prefix": "c92eb574f375666c3ffc86cd499d30a26041b554d905c4c5790ad80f828dbbd3"
+      },
+      {
+        "_path": "lib/gcc/x86_64-conda-linux-gnu/15.2.0/libgfortran.so",
+        "path_type": "softlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0
+      },
+      {
+        "_path": "lib/gcc/x86_64-conda-linux-gnu/15.2.0/libgfortran.spec",
+        "path_type": "hardlink",
+        "sha256": "ad17d9fdf2a82669090146fdbdb88dc9b52f7b7f95efee473404ef8ff354095f",
+        "size_in_bytes": 322,
+        "sha256_in_prefix": "ad17d9fdf2a82669090146fdbdb88dc9b52f7b7f95efee473404ef8ff354095f"
+      },
+      {
+        "_path": "libexec/gcc/x86_64-conda-linux-gnu/15.2.0/f951",
+        "path_type": "hardlink",
+        "sha256": "d134b7c7dc8b8dbbc4a9d4e4f435e80d72279e25a92cd5489f8a9ca38d21cca9",
+        "size_in_bytes": 45928304,
+        "sha256_in_prefix": "d134b7c7dc8b8dbbc4a9d4e4f435e80d72279e25a92cd5489f8a9ca38d21cca9"
+      },
+      {
+        "_path": "share/licenses/gcc-fortran/RUNTIME.LIBRARY.EXCEPTION",
+        "path_type": "hardlink",
+        "sha256": "9d6b43ce4d8de0c878bf16b54d8e7a10d9bd42b75178153e3af6a815bdc90f74",
+        "size_in_bytes": 3324,
+        "sha256_in_prefix": "9d6b43ce4d8de0c878bf16b54d8e7a10d9bd42b75178153e3af6a815bdc90f74"
+      }
+    ]
+  },
+  "link": {
+    "source": "/home/gpelouze/.conda/pkgs/gfortran_impl_linux-64-15.2.0-h281d09f_19",
+    "type": 1
+  }
+}

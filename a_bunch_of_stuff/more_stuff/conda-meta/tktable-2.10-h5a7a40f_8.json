@@ -1,0 +1,95 @@
+{
+  "name": "tktable",
+  "version": "2.10",
+  "build": "h5a7a40f_8",
+  "build_number": 8,
+  "channel": "https://conda.anaconda.org/conda-forge/linux-64",
+  "subdir": "linux-64",
+  "fn": "tktable-2.10-h5a7a40f_8.conda",
+  "md5": "72628f56d7a99b86efa435a0b97a4b47",
+  "url": "https://conda.anaconda.org/conda-forge/linux-64/tktable-2.10-h5a7a40f_8.conda",
+  "sha256": "3e20b2f2902a1f402ef2420ce2b9e8c91f9e02748d55530894ac1f640561fdd0",
+  "depends": [
+    "tk",
+    "__glibc >=2.17,<3.0.a0",
+    "libgcc >=14",
+    "tk >=8.6.13,<8.7.0a0",
+    "xorg-libx11 >=1.8.13,<2.0a0"
+  ],
+  "constrains": [],
+  "license": "TCL",
+  "timestamp": 1773732786017,
+  "size": 102544,
+  "_requested_specs": [],
+  "package_tarball_full_path": "/home/gpelouze/.conda/pkgs/tktable-2.10-h5a7a40f_8.conda",
+  "extracted_package_dir": "/home/gpelouze/.conda/pkgs/tktable-2.10-h5a7a40f_8",
+  "files": [
+    "lib/Tktable2.10/README.txt",
+    "lib/Tktable2.10/html/tkTable.html",
+    "lib/Tktable2.10/libTktable2.10.so",
+    "lib/Tktable2.10/license.txt",
+    "lib/Tktable2.10/pkgIndex.tcl",
+    "lib/Tktable2.10/tkTable.tcl",
+    "lib/Tktable2.10/tktable.py"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "lib/Tktable2.10/README.txt",
+        "path_type": "hardlink",
+        "sha256": "62d23455b356b97a12b5df0491f048059c2c8a93f8a3d669106368679ca59a60",
+        "size_in_bytes": 5048,
+        "sha256_in_prefix": "62d23455b356b97a12b5df0491f048059c2c8a93f8a3d669106368679ca59a60"
+      },
+      {
+        "_path": "lib/Tktable2.10/html/tkTable.html",
+        "path_type": "hardlink",
+        "sha256": "c9cb35d4e48f58ffd53c4b6b26905919bfb73dc8a58868ae2293cf3c34c45c49",
+        "size_in_bytes": 66891,
+        "sha256_in_prefix": "c9cb35d4e48f58ffd53c4b6b26905919bfb73dc8a58868ae2293cf3c34c45c49"
+      },
+      {
+        "_path": "lib/Tktable2.10/libTktable2.10.so",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/bld/rattler-build_tktable_1773732786/host_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeh",
+        "file_mode": "binary",
+        "path_type": "hardlink",
+        "sha256": "debb889abb3d0236206418b5b8872e5629c3eb7052337b525e0baa3d7d7328a9",
+        "size_in_bytes": 168792,
+        "sha256_in_prefix": "0198e35f5133b1cb4a18c773384248d4b6728464218f277e687461b240bb5d47"
+      },
+      {
+        "_path": "lib/Tktable2.10/license.txt",
+        "path_type": "hardlink",
+        "sha256": "450010d597a82621202d5c49691df11d343c5c5d3cf651026c2a94ddcf507b13",
+        "size_in_bytes": 2037,
+        "sha256_in_prefix": "450010d597a82621202d5c49691df11d343c5c5d3cf651026c2a94ddcf507b13"
+      },
+      {
+        "_path": "lib/Tktable2.10/pkgIndex.tcl",
+        "path_type": "hardlink",
+        "sha256": "1c125b787095fce09cb7c3d1d6f1d7ba0aa17a5a80a45d5ccc0f7292e600d89e",
+        "size_in_bytes": 137,
+        "sha256_in_prefix": "1c125b787095fce09cb7c3d1d6f1d7ba0aa17a5a80a45d5ccc0f7292e600d89e"
+      },
+      {
+        "_path": "lib/Tktable2.10/tkTable.tcl",
+        "path_type": "hardlink",
+        "sha256": "26b499467819147b70f12be9ce5ebc015a1f7c2bb3cea1b4cecdd9c5ef145283",
+        "size_in_bytes": 24094,
+        "sha256_in_prefix": "26b499467819147b70f12be9ce5ebc015a1f7c2bb3cea1b4cecdd9c5ef145283"
+      },
+      {
+        "_path": "lib/Tktable2.10/tktable.py",
+        "path_type": "hardlink",
+        "sha256": "e3bcd602262f21da4948475bc0eabc68cf1e931c48cb3e43ee5a02667db82ab2",
+        "size_in_bytes": 24086,
+        "sha256_in_prefix": "e3bcd602262f21da4948475bc0eabc68cf1e931c48cb3e43ee5a02667db82ab2"
+      }
+    ]
+  },
+  "link": {
+    "source": "/home/gpelouze/.conda/pkgs/tktable-2.10-h5a7a40f_8",
+    "type": 1
+  }
+}

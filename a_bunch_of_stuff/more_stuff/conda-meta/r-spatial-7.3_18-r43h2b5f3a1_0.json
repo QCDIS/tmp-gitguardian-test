@@ -1,0 +1,459 @@
+{
+  "name": "r-spatial",
+  "version": "7.3_18",
+  "build": "r43h2b5f3a1_0",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/conda-forge/linux-64",
+  "subdir": "linux-64",
+  "fn": "r-spatial-7.3_18-r43h2b5f3a1_0.conda",
+  "md5": "c7e699fe0b6df04ce8ebf71705c676ea",
+  "url": "https://conda.anaconda.org/conda-forge/linux-64/r-spatial-7.3_18-r43h2b5f3a1_0.conda",
+  "sha256": "6e562bd973181c95c7d95bb748d95fc0cd471bd9f8a800b7a840b44be807caba",
+  "depends": [
+    "__glibc >=2.17,<3.0.a0",
+    "libgcc >=13",
+    "r-base >=4.3,<4.4.0a0"
+  ],
+  "constrains": [],
+  "license": "GPL-2.0-or-later",
+  "timestamp": 1735775944694,
+  "size": 153221,
+  "_requested_specs": [],
+  "package_tarball_full_path": "/home/gpelouze/.conda/pkgs/r-spatial-7.3_18-r43h2b5f3a1_0.conda",
+  "extracted_package_dir": "/home/gpelouze/.conda/pkgs/r-spatial-7.3_18-r43h2b5f3a1_0",
+  "files": [
+    "lib/R/library/spatial/CITATION",
+    "lib/R/library/spatial/DESCRIPTION",
+    "lib/R/library/spatial/INDEX",
+    "lib/R/library/spatial/Meta/Rd.rds",
+    "lib/R/library/spatial/Meta/features.rds",
+    "lib/R/library/spatial/Meta/hsearch.rds",
+    "lib/R/library/spatial/Meta/links.rds",
+    "lib/R/library/spatial/Meta/nsInfo.rds",
+    "lib/R/library/spatial/Meta/package.rds",
+    "lib/R/library/spatial/NAMESPACE",
+    "lib/R/library/spatial/NEWS",
+    "lib/R/library/spatial/PP.files",
+    "lib/R/library/spatial/R/spatial",
+    "lib/R/library/spatial/R/spatial.rdb",
+    "lib/R/library/spatial/R/spatial.rdx",
+    "lib/R/library/spatial/help/AnIndex",
+    "lib/R/library/spatial/help/aliases.rds",
+    "lib/R/library/spatial/help/paths.rds",
+    "lib/R/library/spatial/help/spatial.rdb",
+    "lib/R/library/spatial/help/spatial.rdx",
+    "lib/R/library/spatial/html/00Index.html",
+    "lib/R/library/spatial/html/R.css",
+    "lib/R/library/spatial/libs/spatial.so",
+    "lib/R/library/spatial/po/de/LC_MESSAGES/R-spatial.mo",
+    "lib/R/library/spatial/po/en@quot/LC_MESSAGES/R-spatial.mo",
+    "lib/R/library/spatial/po/fr/LC_MESSAGES/R-spatial.mo",
+    "lib/R/library/spatial/po/it/LC_MESSAGES/R-spatial.mo",
+    "lib/R/library/spatial/po/ko/LC_MESSAGES/R-spatial.mo",
+    "lib/R/library/spatial/po/pl/LC_MESSAGES/R-spatial.mo",
+    "lib/R/library/spatial/ppdata/agter.dat",
+    "lib/R/library/spatial/ppdata/caveolae.dat",
+    "lib/R/library/spatial/ppdata/cells.dat",
+    "lib/R/library/spatial/ppdata/davis.dat",
+    "lib/R/library/spatial/ppdata/drumlin.dat",
+    "lib/R/library/spatial/ppdata/eagles.dat",
+    "lib/R/library/spatial/ppdata/fig1b.dat",
+    "lib/R/library/spatial/ppdata/fig1c.dat",
+    "lib/R/library/spatial/ppdata/fig2a.dat",
+    "lib/R/library/spatial/ppdata/fig2b.dat",
+    "lib/R/library/spatial/ppdata/fig3a.dat",
+    "lib/R/library/spatial/ppdata/fig3b.dat",
+    "lib/R/library/spatial/ppdata/fig3c.dat",
+    "lib/R/library/spatial/ppdata/grocery.dat",
+    "lib/R/library/spatial/ppdata/hccells.dat",
+    "lib/R/library/spatial/ppdata/nztrees.dat",
+    "lib/R/library/spatial/ppdata/pairfn.dat",
+    "lib/R/library/spatial/ppdata/pereg.dat",
+    "lib/R/library/spatial/ppdata/pines.dat",
+    "lib/R/library/spatial/ppdata/redwood.dat",
+    "lib/R/library/spatial/ppdata/schools.dat",
+    "lib/R/library/spatial/ppdata/stowns1.dat",
+    "lib/R/library/spatial/ppdata/tokyo.dat",
+    "lib/R/library/spatial/ppdata/towns.dat"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "lib/R/library/spatial/CITATION",
+        "path_type": "hardlink",
+        "sha256": "cc07fed32b2f74f0c7be2478e2484dbb0937b9a17931f012df60a0de48433922",
+        "size_in_bytes": 694,
+        "sha256_in_prefix": "cc07fed32b2f74f0c7be2478e2484dbb0937b9a17931f012df60a0de48433922"
+      },
+      {
+        "_path": "lib/R/library/spatial/DESCRIPTION",
+        "path_type": "hardlink",
+        "sha256": "b767a26b7e8185a9d4301429c098d16c1733accee86a0b7ba079f56a5db86d8b",
+        "size_in_bytes": 914,
+        "sha256_in_prefix": "b767a26b7e8185a9d4301429c098d16c1733accee86a0b7ba079f56a5db86d8b"
+      },
+      {
+        "_path": "lib/R/library/spatial/INDEX",
+        "path_type": "hardlink",
+        "sha256": "f7ace516067fe87e517e8865feee0a7914af953a06a5e5127c93458b96b12d33",
+        "size_in_bytes": 1504,
+        "sha256_in_prefix": "f7ace516067fe87e517e8865feee0a7914af953a06a5e5127c93458b96b12d33"
+      },
+      {
+        "_path": "lib/R/library/spatial/Meta/Rd.rds",
+        "path_type": "hardlink",
+        "sha256": "5c33c8ab963965be435fb11abda956903f063bd612533953567276a02934d96a",
+        "size_in_bytes": 938,
+        "sha256_in_prefix": "5c33c8ab963965be435fb11abda956903f063bd612533953567276a02934d96a"
+      },
+      {
+        "_path": "lib/R/library/spatial/Meta/features.rds",
+        "path_type": "hardlink",
+        "sha256": "c2b8497d90ea570203bb214fc9b322aa1ed6365669dcb579554562f9253f5745",
+        "size_in_bytes": 123,
+        "sha256_in_prefix": "c2b8497d90ea570203bb214fc9b322aa1ed6365669dcb579554562f9253f5745"
+      },
+      {
+        "_path": "lib/R/library/spatial/Meta/hsearch.rds",
+        "path_type": "hardlink",
+        "sha256": "1d20bad70e9edd5a6c74b7785f1e5c709cafd97a355f98ce0b8273ca0c195382",
+        "size_in_bytes": 900,
+        "sha256_in_prefix": "1d20bad70e9edd5a6c74b7785f1e5c709cafd97a355f98ce0b8273ca0c195382"
+      },
+      {
+        "_path": "lib/R/library/spatial/Meta/links.rds",
+        "path_type": "hardlink",
+        "sha256": "7ad0d49bb85424b9d44b95d88c1ec32e72f7a888aef3532b2018032147a9c53a",
+        "size_in_bytes": 389,
+        "sha256_in_prefix": "7ad0d49bb85424b9d44b95d88c1ec32e72f7a888aef3532b2018032147a9c53a"
+      },
+      {
+        "_path": "lib/R/library/spatial/Meta/nsInfo.rds",
+        "path_type": "hardlink",
+        "sha256": "03926102f871802b3e43b2a3929bf50bf29cce17aee977569a2bd1792c727d2f",
+        "size_in_bytes": 581,
+        "sha256_in_prefix": "03926102f871802b3e43b2a3929bf50bf29cce17aee977569a2bd1792c727d2f"
+      },
+      {
+        "_path": "lib/R/library/spatial/Meta/package.rds",
+        "path_type": "hardlink",
+        "sha256": "2657e72f0ab560a8508c74b99a535eade32b5bf6075b9658becb4cbc054d6375",
+        "size_in_bytes": 942,
+        "sha256_in_prefix": "2657e72f0ab560a8508c74b99a535eade32b5bf6075b9658becb4cbc054d6375"
+      },
+      {
+        "_path": "lib/R/library/spatial/NAMESPACE",
+        "path_type": "hardlink",
+        "sha256": "6efa1756aa5c3c92de62eb30b0daeb107e142046fc879fc02302f284237fac6c",
+        "size_in_bytes": 689,
+        "sha256_in_prefix": "6efa1756aa5c3c92de62eb30b0daeb107e142046fc879fc02302f284237fac6c"
+      },
+      {
+        "_path": "lib/R/library/spatial/NEWS",
+        "path_type": "hardlink",
+        "sha256": "e4927d53b90fab86308f204617d763aec43c7120b9b5906782ab8fa363e8c430",
+        "size_in_bytes": 550,
+        "sha256_in_prefix": "e4927d53b90fab86308f204617d763aec43c7120b9b5906782ab8fa363e8c430"
+      },
+      {
+        "_path": "lib/R/library/spatial/PP.files",
+        "path_type": "hardlink",
+        "sha256": "19c5c3e8cc06fedc637671999ba41b2d609c8f80aecfbe7265c8bf2f282a0195",
+        "size_in_bytes": 1760,
+        "sha256_in_prefix": "19c5c3e8cc06fedc637671999ba41b2d609c8f80aecfbe7265c8bf2f282a0195"
+      },
+      {
+        "_path": "lib/R/library/spatial/R/spatial",
+        "path_type": "hardlink",
+        "sha256": "570ca456b280cdeb201ef5ebdf22dc8f80092e2c0c68e33c7f73340e420f3759",
+        "size_in_bytes": 1058,
+        "sha256_in_prefix": "570ca456b280cdeb201ef5ebdf22dc8f80092e2c0c68e33c7f73340e420f3759"
+      },
+      {
+        "_path": "lib/R/library/spatial/R/spatial.rdb",
+        "path_type": "hardlink",
+        "sha256": "fb3ab2132232908871f122e31be2155b359332b8cd41281752a387feadf73c9f",
+        "size_in_bytes": 45557,
+        "sha256_in_prefix": "fb3ab2132232908871f122e31be2155b359332b8cd41281752a387feadf73c9f"
+      },
+      {
+        "_path": "lib/R/library/spatial/R/spatial.rdx",
+        "path_type": "hardlink",
+        "sha256": "cf56463da97fccdad59c343aa7db28504a08437f0f7aa4cae1db082a24cdc934",
+        "size_in_bytes": 716,
+        "sha256_in_prefix": "cf56463da97fccdad59c343aa7db28504a08437f0f7aa4cae1db082a24cdc934"
+      },
+      {
+        "_path": "lib/R/library/spatial/help/AnIndex",
+        "path_type": "hardlink",
+        "sha256": "aa04fc2f2ae2a73f66e26fb425ae0a0df5f5078f4955a927aed242a1991f73da",
+        "size_in_bytes": 421,
+        "sha256_in_prefix": "aa04fc2f2ae2a73f66e26fb425ae0a0df5f5078f4955a927aed242a1991f73da"
+      },
+      {
+        "_path": "lib/R/library/spatial/help/aliases.rds",
+        "path_type": "hardlink",
+        "sha256": "27387edea7fd15bddbb50ba1cc6d248fc4068629b630f6cb2f515c37d4f06a15",
+        "size_in_bytes": 263,
+        "sha256_in_prefix": "27387edea7fd15bddbb50ba1cc6d248fc4068629b630f6cb2f515c37d4f06a15"
+      },
+      {
+        "_path": "lib/R/library/spatial/help/paths.rds",
+        "path_type": "hardlink",
+        "sha256": "8d85ff47319a430d96a0afd451cedf067b38e67e0572ae5ae4aa5453721a08b0",
+        "size_in_bytes": 328,
+        "sha256_in_prefix": "8d85ff47319a430d96a0afd451cedf067b38e67e0572ae5ae4aa5453721a08b0"
+      },
+      {
+        "_path": "lib/R/library/spatial/help/spatial.rdb",
+        "path_type": "hardlink",
+        "sha256": "619cb68304a84dc345c2809661b86b411ff7b2424362b3cd72596d8eae18e402",
+        "size_in_bytes": 47546,
+        "sha256_in_prefix": "619cb68304a84dc345c2809661b86b411ff7b2424362b3cd72596d8eae18e402"
+      },
+      {
+        "_path": "lib/R/library/spatial/help/spatial.rdx",
+        "path_type": "hardlink",
+        "sha256": "df6628dfc85f9f266172140191adbfdcd05146142ce7b7e416c0400f04b435ae",
+        "size_in_bytes": 598,
+        "sha256_in_prefix": "df6628dfc85f9f266172140191adbfdcd05146142ce7b7e416c0400f04b435ae"
+      },
+      {
+        "_path": "lib/R/library/spatial/html/00Index.html",
+        "path_type": "hardlink",
+        "sha256": "869dc8ed8a66f032d0974b713b39addd8867fb6e62e8036db57e2b39c960082e",
+        "size_in_bytes": 4112,
+        "sha256_in_prefix": "869dc8ed8a66f032d0974b713b39addd8867fb6e62e8036db57e2b39c960082e"
+      },
+      {
+        "_path": "lib/R/library/spatial/html/R.css",
+        "path_type": "hardlink",
+        "sha256": "52144cf4c349f7f2cf131342f81bbc43c6514ba2274556815df88918fdeb189b",
+        "size_in_bytes": 1844,
+        "sha256_in_prefix": "52144cf4c349f7f2cf131342f81bbc43c6514ba2274556815df88918fdeb189b"
+      },
+      {
+        "_path": "lib/R/library/spatial/libs/spatial.so",
+        "path_type": "hardlink",
+        "sha256": "c420a609fec2c641ad7ef464f71044665c313053af5b69acb8c7770edccfcdf4",
+        "size_in_bytes": 33400,
+        "sha256_in_prefix": "c420a609fec2c641ad7ef464f71044665c313053af5b69acb8c7770edccfcdf4"
+      },
+      {
+        "_path": "lib/R/library/spatial/po/de/LC_MESSAGES/R-spatial.mo",
+        "path_type": "hardlink",
+        "sha256": "ed1dce7545c2eb2237a87a89391e342416770d25f7507be6e8ce01be59f2be59",
+        "size_in_bytes": 1486,
+        "sha256_in_prefix": "ed1dce7545c2eb2237a87a89391e342416770d25f7507be6e8ce01be59f2be59"
+      },
+      {
+        "_path": "lib/R/library/spatial/po/en@quot/LC_MESSAGES/R-spatial.mo",
+        "path_type": "hardlink",
+        "sha256": "06c1d270631424d5c514786a369b97c13cc84cef5f9e47d8e53d0c72e5bad2fe",
+        "size_in_bytes": 1353,
+        "sha256_in_prefix": "06c1d270631424d5c514786a369b97c13cc84cef5f9e47d8e53d0c72e5bad2fe"
+      },
+      {
+        "_path": "lib/R/library/spatial/po/fr/LC_MESSAGES/R-spatial.mo",
+        "path_type": "hardlink",
+        "sha256": "1697157855abb094daa0c1258b871c448a367a745365546d8eefdc9010e4ae82",
+        "size_in_bytes": 1544,
+        "sha256_in_prefix": "1697157855abb094daa0c1258b871c448a367a745365546d8eefdc9010e4ae82"
+      },
+      {
+        "_path": "lib/R/library/spatial/po/it/LC_MESSAGES/R-spatial.mo",
+        "path_type": "hardlink",
+        "sha256": "464efdf9147a3cba7864691775b19dcabbd5ad91e2093ea362929b087d9d53bb",
+        "size_in_bytes": 1471,
+        "sha256_in_prefix": "464efdf9147a3cba7864691775b19dcabbd5ad91e2093ea362929b087d9d53bb"
+      },
+      {
+        "_path": "lib/R/library/spatial/po/ko/LC_MESSAGES/R-spatial.mo",
+        "path_type": "hardlink",
+        "sha256": "fa6e31b721bfb44d4478c9919edc8865215d4057793b60b4af67d27522cf3173",
+        "size_in_bytes": 1700,
+        "sha256_in_prefix": "fa6e31b721bfb44d4478c9919edc8865215d4057793b60b4af67d27522cf3173"
+      },
+      {
+        "_path": "lib/R/library/spatial/po/pl/LC_MESSAGES/R-spatial.mo",
+        "path_type": "hardlink",
+        "sha256": "62ebc4d62d1db0eeb8054b4be924dc3bc73fc9834d029c6ba3119b3e381e8e43",
+        "size_in_bytes": 1671,
+        "sha256_in_prefix": "62ebc4d62d1db0eeb8054b4be924dc3bc73fc9834d029c6ba3119b3e381e8e43"
+      },
+      {
+        "_path": "lib/R/library/spatial/ppdata/agter.dat",
+        "path_type": "hardlink",
+        "sha256": "e07de4765f6fc9d2ef8446f4e70131f61b7ee43a0ad85ab1711563ba35ce69d5",
+        "size_in_bytes": 425,
+        "sha256_in_prefix": "e07de4765f6fc9d2ef8446f4e70131f61b7ee43a0ad85ab1711563ba35ce69d5"
+      },
+      {
+        "_path": "lib/R/library/spatial/ppdata/caveolae.dat",
+        "path_type": "hardlink",
+        "sha256": "787884071a1a45cfbd9ee0ea3656460857c955780de025ea14532f85c065d1ed",
+        "size_in_bytes": 3501,
+        "sha256_in_prefix": "787884071a1a45cfbd9ee0ea3656460857c955780de025ea14532f85c065d1ed"
+      },
+      {
+        "_path": "lib/R/library/spatial/ppdata/cells.dat",
+        "path_type": "hardlink",
+        "sha256": "62935a1b596b4c55bd7a17857f40e14f25c8197c094bdd442dc93abc85adbfc7",
+        "size_in_bytes": 408,
+        "sha256_in_prefix": "62935a1b596b4c55bd7a17857f40e14f25c8197c094bdd442dc93abc85adbfc7"
+      },
+      {
+        "_path": "lib/R/library/spatial/ppdata/davis.dat",
+        "path_type": "hardlink",
+        "sha256": "0396a87b6c7ba5452ca4d20e9dd01a76e976b3542a4ac4f6c6c723d38334ed18",
+        "size_in_bytes": 306,
+        "sha256_in_prefix": "0396a87b6c7ba5452ca4d20e9dd01a76e976b3542a4ac4f6c6c723d38334ed18"
+      },
+      {
+        "_path": "lib/R/library/spatial/ppdata/drumlin.dat",
+        "path_type": "hardlink",
+        "sha256": "cc6ede3069ce16ad055fac4ca94defe4b80272895e3c5a2ebdbe332d78bc4f0b",
+        "size_in_bytes": 2353,
+        "sha256_in_prefix": "cc6ede3069ce16ad055fac4ca94defe4b80272895e3c5a2ebdbe332d78bc4f0b"
+      },
+      {
+        "_path": "lib/R/library/spatial/ppdata/eagles.dat",
+        "path_type": "hardlink",
+        "sha256": "ad8eca3e0b84ec67d680460d9f92229fd5295140991c9a3daf8c98b77d3910fb",
+        "size_in_bytes": 104,
+        "sha256_in_prefix": "ad8eca3e0b84ec67d680460d9f92229fd5295140991c9a3daf8c98b77d3910fb"
+      },
+      {
+        "_path": "lib/R/library/spatial/ppdata/fig1b.dat",
+        "path_type": "hardlink",
+        "sha256": "2a6669aaf201dd83f399ddde36e93c00979b56e00886d38352fa2c4bd61a695e",
+        "size_in_bytes": 3794,
+        "sha256_in_prefix": "2a6669aaf201dd83f399ddde36e93c00979b56e00886d38352fa2c4bd61a695e"
+      },
+      {
+        "_path": "lib/R/library/spatial/ppdata/fig1c.dat",
+        "path_type": "hardlink",
+        "sha256": "b136c8884aff798cf89a1e84317b6b496b25ad41734c611a3e2bf597bc63e710",
+        "size_in_bytes": 4435,
+        "sha256_in_prefix": "b136c8884aff798cf89a1e84317b6b496b25ad41734c611a3e2bf597bc63e710"
+      },
+      {
+        "_path": "lib/R/library/spatial/ppdata/fig2a.dat",
+        "path_type": "hardlink",
+        "sha256": "e560e4cbac256c96cf8cb671e39d6f07de79b9bd83ef8a01701be67e39a613e4",
+        "size_in_bytes": 1675,
+        "sha256_in_prefix": "e560e4cbac256c96cf8cb671e39d6f07de79b9bd83ef8a01701be67e39a613e4"
+      },
+      {
+        "_path": "lib/R/library/spatial/ppdata/fig2b.dat",
+        "path_type": "hardlink",
+        "sha256": "ac975886fbba864dbbb5e40b78ec4952a66f503856424ed28d3fcbb31a1fa29f",
+        "size_in_bytes": 3619,
+        "sha256_in_prefix": "ac975886fbba864dbbb5e40b78ec4952a66f503856424ed28d3fcbb31a1fa29f"
+      },
+      {
+        "_path": "lib/R/library/spatial/ppdata/fig3a.dat",
+        "path_type": "hardlink",
+        "sha256": "3c5463b1b5a901a45dfc347587a402bf4e527a22149e804cd9de7812512ae09b",
+        "size_in_bytes": 882,
+        "sha256_in_prefix": "3c5463b1b5a901a45dfc347587a402bf4e527a22149e804cd9de7812512ae09b"
+      },
+      {
+        "_path": "lib/R/library/spatial/ppdata/fig3b.dat",
+        "path_type": "hardlink",
+        "sha256": "1155f439b36b4ec5e25f62e1acfaebca49c72a6665f831fb6bfccc75543cd70e",
+        "size_in_bytes": 810,
+        "sha256_in_prefix": "1155f439b36b4ec5e25f62e1acfaebca49c72a6665f831fb6bfccc75543cd70e"
+      },
+      {
+        "_path": "lib/R/library/spatial/ppdata/fig3c.dat",
+        "path_type": "hardlink",
+        "sha256": "af3a14144a00c655d0f0fdabcc2041573aa72cb59a61470a0564cb549071e183",
+        "size_in_bytes": 985,
+        "sha256_in_prefix": "af3a14144a00c655d0f0fdabcc2041573aa72cb59a61470a0564cb549071e183"
+      },
+      {
+        "_path": "lib/R/library/spatial/ppdata/grocery.dat",
+        "path_type": "hardlink",
+        "sha256": "ec84b5e64c45b75f042f2ae9c4fd7114fd2acae4e1dd46bcfaa3bc1ff3e80408",
+        "size_in_bytes": 495,
+        "sha256_in_prefix": "ec84b5e64c45b75f042f2ae9c4fd7114fd2acae4e1dd46bcfaa3bc1ff3e80408"
+      },
+      {
+        "_path": "lib/R/library/spatial/ppdata/hccells.dat",
+        "path_type": "hardlink",
+        "sha256": "0154c1445cda7de998487e3e5a12ea6189b7ce9b4d076fee4ebe24f136a54a69",
+        "size_in_bytes": 434,
+        "sha256_in_prefix": "0154c1445cda7de998487e3e5a12ea6189b7ce9b4d076fee4ebe24f136a54a69"
+      },
+      {
+        "_path": "lib/R/library/spatial/ppdata/nztrees.dat",
+        "path_type": "hardlink",
+        "sha256": "aad9e8732a33dc3430dfb0cae5fc539db7fde88acbe577af95529c2e49a45a43",
+        "size_in_bytes": 567,
+        "sha256_in_prefix": "aad9e8732a33dc3430dfb0cae5fc539db7fde88acbe577af95529c2e49a45a43"
+      },
+      {
+        "_path": "lib/R/library/spatial/ppdata/pairfn.dat",
+        "path_type": "hardlink",
+        "sha256": "3ea5cdeec96dbfe1f92aa76ab171a23405370f77299d5be379973996cdedb772",
+        "size_in_bytes": 438,
+        "sha256_in_prefix": "3ea5cdeec96dbfe1f92aa76ab171a23405370f77299d5be379973996cdedb772"
+      },
+      {
+        "_path": "lib/R/library/spatial/ppdata/pereg.dat",
+        "path_type": "hardlink",
+        "sha256": "905598d5aba3fbda88fa78e068ab8b42f8faf4ada5c429d59e88fa477664042c",
+        "size_in_bytes": 149,
+        "sha256_in_prefix": "905598d5aba3fbda88fa78e068ab8b42f8faf4ada5c429d59e88fa477664042c"
+      },
+      {
+        "_path": "lib/R/library/spatial/ppdata/pines.dat",
+        "path_type": "hardlink",
+        "sha256": "db51d414c404d873b2d0e1903af1a1e40bc9f9a56f1f2d78afd0995ce6b5462f",
+        "size_in_bytes": 440,
+        "sha256_in_prefix": "db51d414c404d873b2d0e1903af1a1e40bc9f9a56f1f2d78afd0995ce6b5462f"
+      },
+      {
+        "_path": "lib/R/library/spatial/ppdata/redwood.dat",
+        "path_type": "hardlink",
+        "sha256": "3087a32b3bdb172c37c6b3bfae8d3b8eab4be895931dff69de8d6c4a76eb8dd4",
+        "size_in_bytes": 679,
+        "sha256_in_prefix": "3087a32b3bdb172c37c6b3bfae8d3b8eab4be895931dff69de8d6c4a76eb8dd4"
+      },
+      {
+        "_path": "lib/R/library/spatial/ppdata/schools.dat",
+        "path_type": "hardlink",
+        "sha256": "59c43302d982a4ad8ba1ac5f5a8d67e3a4b821b561aeb0cb36d434d7d59dae44",
+        "size_in_bytes": 553,
+        "sha256_in_prefix": "59c43302d982a4ad8ba1ac5f5a8d67e3a4b821b561aeb0cb36d434d7d59dae44"
+      },
+      {
+        "_path": "lib/R/library/spatial/ppdata/stowns1.dat",
+        "path_type": "hardlink",
+        "sha256": "3bba12aecbda9ec72b280cbb7a7a278b51be97e6efd44075ae71914645858d0a",
+        "size_in_bytes": 733,
+        "sha256_in_prefix": "3bba12aecbda9ec72b280cbb7a7a278b51be97e6efd44075ae71914645858d0a"
+      },
+      {
+        "_path": "lib/R/library/spatial/ppdata/tokyo.dat",
+        "path_type": "hardlink",
+        "sha256": "dec0722ca511e8f12d2678d6d271f2f0abdb805908e1f6b4ebda0da3a377db39",
+        "size_in_bytes": 3049,
+        "sha256_in_prefix": "dec0722ca511e8f12d2678d6d271f2f0abdb805908e1f6b4ebda0da3a377db39"
+      },
+      {
+        "_path": "lib/R/library/spatial/ppdata/towns.dat",
+        "path_type": "hardlink",
+        "sha256": "456e6c30b7f0f81c8569a4156d3e3b977db806d5825acf6dbb4d0198302ffdfb",
+        "size_in_bytes": 849,
+        "sha256_in_prefix": "456e6c30b7f0f81c8569a4156d3e3b977db806d5825acf6dbb4d0198302ffdfb"
+      }
+    ]
+  },
+  "link": {
+    "source": "/home/gpelouze/.conda/pkgs/r-spatial-7.3_18-r43h2b5f3a1_0",
+    "type": 1
+  }
+}

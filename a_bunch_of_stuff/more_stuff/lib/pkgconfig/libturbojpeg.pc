@@ -1,0 +1,10 @@
+prefix=/home/gpelouze/.conda/envs/naavre-containerizer-service
+exec_prefix=/home/gpelouze/.conda/envs/naavre-containerizer-service
+libdir=/home/gpelouze/.conda/envs/naavre-containerizer-service/lib
+includedir=/home/gpelouze/.conda/envs/naavre-containerizer-service/include
+
+Name: libturbojpeg
+Description: A SIMD-accelerated JPEG codec that provides the TurboJPEG API
+Version: 3.1.4.1
+Libs: -L${libdir} -lturbojpeg
+Cflags: -I${includedir}

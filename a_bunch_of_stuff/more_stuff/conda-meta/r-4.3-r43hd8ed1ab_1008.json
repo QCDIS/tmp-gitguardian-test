@@ -1,0 +1,37 @@
+{
+  "name": "r",
+  "version": "4.3",
+  "build": "r43hd8ed1ab_1008",
+  "build_number": 1008,
+  "channel": "https://conda.anaconda.org/conda-forge/noarch",
+  "subdir": "noarch",
+  "fn": "r-4.3-r43hd8ed1ab_1008.conda",
+  "md5": "38ba77cf4c98a16550a61b415597a524",
+  "url": "https://conda.anaconda.org/conda-forge/noarch/r-4.3-r43hd8ed1ab_1008.conda",
+  "sha256": "08801b3fb5dac8a2e2dd3b0ee852703f2abadeaa62f51764e6cd5f948782fc2b",
+  "depends": [
+    "r-base >=4.3,<4.4.0a0",
+    "r-recommended"
+  ],
+  "constrains": [],
+  "noarch": "generic",
+  "license": "GPL-3.0-only",
+  "package_type": "noarch_generic",
+  "timestamp": 1722424618353,
+  "size": 17981,
+  "requested_spec": "r=4.3",
+  "package_tarball_full_path": "/home/gpelouze/.conda/pkgs/r-4.3-r43hd8ed1ab_1008.conda",
+  "extracted_package_dir": "/home/gpelouze/.conda/pkgs/r-4.3-r43hd8ed1ab_1008",
+  "files": [],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": []
+  },
+  "link": {
+    "source": "/home/gpelouze/.conda/pkgs/r-4.3-r43hd8ed1ab_1008",
+    "type": 1
+  },
+  "requested_specs": [
+    "r=4.3"
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "name": "r-lobstr",
+  "version": "1.1.2",
+  "build": "r43ha18555a_4",
+  "build_number": 4,
+  "channel": "https://conda.anaconda.org/conda-forge/linux-64",
+  "subdir": "linux-64",
+  "fn": "r-lobstr-1.1.2-r43ha18555a_4.conda",
+  "md5": "831217097d7cd60de581a82ac12a4a08",
+  "url": "https://conda.anaconda.org/conda-forge/linux-64/r-lobstr-1.1.2-r43ha18555a_4.conda",
+  "sha256": "64893d6b1c5adb5ac3963aed2d9d9a5c18378b0d50518e1fae5212ab45ba26da",
+  "depends": [
+    "libgcc-ng >=12",
+    "libstdcxx-ng >=12",
+    "r-base >=4.3,<4.4.0a0",
+    "r-cpp11 >=0.4.2",
+    "r-crayon",
+    "r-prettyunits",
+    "r-rlang >=1.0.0"
+  ],
+  "constrains": [],
+  "license": "MIT",
+  "timestamp": 1719862699916,
+  "size": 140202,
+  "requested_spec": "r-lobstr=1.1.2",
+  "package_tarball_full_path": "/home/gpelouze/.conda/pkgs/r-lobstr-1.1.2-r43ha18555a_4.conda",
+  "extracted_package_dir": "/home/gpelouze/.conda/pkgs/r-lobstr-1.1.2-r43ha18555a_4",
+  "files": [
+    "lib/R/library/lobstr/DESCRIPTION",
+    "lib/R/library/lobstr/INDEX",
+    "lib/R/library/lobstr/LICENSE",
+    "lib/R/library/lobstr/Meta/Rd.rds",
+    "lib/R/library/lobstr/Meta/features.rds",
+    "lib/R/library/lobstr/Meta/hsearch.rds",
+    "lib/R/library/lobstr/Meta/links.rds",
+    "lib/R/library/lobstr/Meta/nsInfo.rds",
+    "lib/R/library/lobstr/Meta/package.rds",
+    "lib/R/library/lobstr/NAMESPACE",
+    "lib/R/library/lobstr/NEWS.md",
+    "lib/R/library/lobstr/R/lobstr",
+    "lib/R/library/lobstr/R/lobstr.rdb",
+    "lib/R/library/lobstr/R/lobstr.rdx",
+    "lib/R/library/lobstr/help/AnIndex",
+    "lib/R/library/lobstr/help/aliases.rds",
+    "lib/R/library/lobstr/help/figures/logo.png",
+    "lib/R/library/lobstr/help/lobstr.rdb",
+    "lib/R/library/lobstr/help/lobstr.rdx",
+    "lib/R/library/lobstr/help/paths.rds",
+    "lib/R/library/lobstr/html/00Index.html",
+    "lib/R/library/lobstr/html/R.css",
+    "lib/R/library/lobstr/libs/lobstr.so"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "lib/R/library/lobstr/DESCRIPTION",
+        "path_type": "hardlink",
+        "sha256": "942bac32b074e933d15262c8aeaf08bbd7669b03b70c39dd0635215e30630ba7",
+        "size_in_bytes": 1224,
+        "sha256_in_prefix": "942bac32b074e933d15262c8aeaf08bbd7669b03b70c39dd0635215e30630ba7"
+      },
+      {
+        "_path": "lib/R/library/lobstr/INDEX",
+        "path_type": "hardlink",
+        "sha256": "6f64f44d7450adc24ad80d730a66a71545665b8c76c589f176ca9566b0678b98",
+        "size_in_bytes": 528,
+        "sha256_in_prefix": "6f64f44d7450adc24ad80d730a66a71545665b8c76c589f176ca9566b0678b98"
+      },
+      {
+        "_path": "lib/R/library/lobstr/LICENSE",
+        "path_type": "hardlink",
+        "sha256": "740811cdd21711a389058fc249e2f7110ae0569fa2b721e0b86a7e9b94174a8e",
+        "size_in_bytes": 44,
+        "sha256_in_prefix": "740811cdd21711a389058fc249e2f7110ae0569fa2b721e0b86a7e9b94174a8e"
+      },
+      {
+        "_path": "lib/R/library/lobstr/Meta/Rd.rds",
+        "path_type": "hardlink",
+        "sha256": "d96ce39608563759918647ce87e93950b50143dc895feed4fba61cf75b739747",
+        "size_in_bytes": 535,
+        "sha256_in_prefix": "d96ce39608563759918647ce87e93950b50143dc895feed4fba61cf75b739747"
+      },
+      {
+        "_path": "lib/R/library/lobstr/Meta/features.rds",
+        "path_type": "hardlink",
+        "sha256": "c2b8497d90ea570203bb214fc9b322aa1ed6365669dcb579554562f9253f5745",
+        "size_in_bytes": 123,
+        "sha256_in_prefix": "c2b8497d90ea570203bb214fc9b322aa1ed6365669dcb579554562f9253f5745"
+      },
+      {
+        "_path": "lib/R/library/lobstr/Meta/hsearch.rds",
+        "path_type": "hardlink",
+        "sha256": "a22d04dc56bf92e763b84ef200fe9b96b778205da2a5b844fa83e48475a17418",
+        "size_in_bytes": 551,
+        "sha256_in_prefix": "a22d04dc56bf92e763b84ef200fe9b96b778205da2a5b844fa83e48475a17418"
+      },
+      {
+        "_path": "lib/R/library/lobstr/Meta/links.rds",
+        "path_type": "hardlink",
+        "sha256": "e588dba76ad5055c90bfff3e8972bda54fc9a3cd86a9e6fe58ba19c45775b41d",
+        "size_in_bytes": 210,
+        "sha256_in_prefix": "e588dba76ad5055c90bfff3e8972bda54fc9a3cd86a9e6fe58ba19c45775b41d"
+      },
+      {
+        "_path": "lib/R/library/lobstr/Meta/nsInfo.rds",
+        "path_type": "hardlink",
+        "sha256": "b91ae769c9f1075de196145beeebce3f507e84faa8ab31049dbb7573795c9576",
+        "size_in_bytes": 454,
+        "sha256_in_prefix": "b91ae769c9f1075de196145beeebce3f507e84faa8ab31049dbb7573795c9576"
+      },
+      {
+        "_path": "lib/R/library/lobstr/Meta/package.rds",
+        "path_type": "hardlink",
+        "sha256": "2748b89df44b9bf07bbd7b95f4308eb71fcb24efcaf3f7eee103a68d37656b0e",
+        "size_in_bytes": 1228,
+        "sha256_in_prefix": "2748b89df44b9bf07bbd7b95f4308eb71fcb24efcaf3f7eee103a68d37656b0e"
+      },
+      {
+        "_path": "lib/R/library/lobstr/NAMESPACE",
+        "path_type": "hardlink",
+        "sha256": "21bed08471f151e78156bcae24d5ff1d8fca1028a42e3af7bf81546329f6cf81",
+        "size_in_bytes": 625,
+        "sha256_in_prefix": "21bed08471f151e78156bcae24d5ff1d8fca1028a42e3af7bf81546329f6cf81"
+      },
+      {
+        "_path": "lib/R/library/lobstr/NEWS.md",
+        "path_type": "hardlink",
+        "sha256": "d8cffd869be695b9fbb74f96bfcbdef616192ed6b2332e62c1eb326e43564ecc",
+        "size_in_bytes": 1228,
+        "sha256_in_prefix": "d8cffd869be695b9fbb74f96bfcbdef616192ed6b2332e62c1eb326e43564ecc"
+      },
+      {
+        "_path": "lib/R/library/lobstr/R/lobstr",
+        "path_type": "hardlink",
+        "sha256": "570ca456b280cdeb201ef5ebdf22dc8f80092e2c0c68e33c7f73340e420f3759",
+        "size_in_bytes": 1058,
+        "sha256_in_prefix": "570ca456b280cdeb201ef5ebdf22dc8f80092e2c0c68e33c7f73340e420f3759"
+      },
+      {
+        "_path": "lib/R/library/lobstr/R/lobstr.rdb",
+        "path_type": "hardlink",
+        "sha256": "3888458d0634e89b04f552a47f4798b1f367dad1ae06ee062057452a3bc02e92",
+        "size_in_bytes": 46099,
+        "sha256_in_prefix": "3888458d0634e89b04f552a47f4798b1f367dad1ae06ee062057452a3bc02e92"
+      },
+      {
+        "_path": "lib/R/library/lobstr/R/lobstr.rdx",
+        "path_type": "hardlink",
+        "sha256": "8b90e275729110c558e7cebf27c37255d3cabda135146f145d06a2a49ec43fe8",
+        "size_in_bytes": 1160,
+        "sha256_in_prefix": "8b90e275729110c558e7cebf27c37255d3cabda135146f145d06a2a49ec43fe8"
+      },
+      {
+        "_path": "lib/R/library/lobstr/help/AnIndex",
+        "path_type": "hardlink",
+        "sha256": "cb7fb6006786f79eea30ab7e9cc71529eb8e07400d2d47e79f87704117859eea",
+        "size_in_bytes": 156,
+        "sha256_in_prefix": "cb7fb6006786f79eea30ab7e9cc71529eb8e07400d2d47e79f87704117859eea"
+      },
+      {
+        "_path": "lib/R/library/lobstr/help/aliases.rds",
+        "path_type": "hardlink",
+        "sha256": "a0e40ab426166570cdec8beef1f50a69dc15a41fabdc813e91f150f87f77060d",
+        "size_in_bytes": 146,
+        "sha256_in_prefix": "a0e40ab426166570cdec8beef1f50a69dc15a41fabdc813e91f150f87f77060d"
+      },
+      {
+        "_path": "lib/R/library/lobstr/help/figures/logo.png",
+        "path_type": "hardlink",
+        "sha256": "af17f46adaed6df7841a8aebe921b28e870c49f92c7f743e334e5d498f464da9",
+        "size_in_bytes": 28479,
+        "sha256_in_prefix": "af17f46adaed6df7841a8aebe921b28e870c49f92c7f743e334e5d498f464da9"
+      },
+      {
+        "_path": "lib/R/library/lobstr/help/lobstr.rdb",
+        "path_type": "hardlink",
+        "sha256": "9389d74219560a1fb362ecca8630a160a945a448214d467cea9f6aa94b9f3448",
+        "size_in_bytes": 20123,
+        "sha256_in_prefix": "9389d74219560a1fb362ecca8630a160a945a448214d467cea9f6aa94b9f3448"
+      },
+      {
+        "_path": "lib/R/library/lobstr/help/lobstr.rdx",
+        "path_type": "hardlink",
+        "sha256": "fb6bb4ce52132309a24c2ca18c736e11b237988647d580d6d32cb7f2703b4daa",
+        "size_in_bytes": 333,
+        "sha256_in_prefix": "fb6bb4ce52132309a24c2ca18c736e11b237988647d580d6d32cb7f2703b4daa"
+      },
+      {
+        "_path": "lib/R/library/lobstr/help/paths.rds",
+        "path_type": "hardlink",
+        "sha256": "2491a8ff99bfe8e1f9dbc708962d04cf069eb9d38fcc1eb54606cb0507c93927",
+        "size_in_bytes": 215,
+        "sha256_in_prefix": "2491a8ff99bfe8e1f9dbc708962d04cf069eb9d38fcc1eb54606cb0507c93927"
+      },
+      {
+        "_path": "lib/R/library/lobstr/html/00Index.html",
+        "path_type": "hardlink",
+        "sha256": "8bbb1885254b824003ffc422dc37788288f80242ed68971bc016ea9e7fae6e7e",
+        "size_in_bytes": 2248,
+        "sha256_in_prefix": "8bbb1885254b824003ffc422dc37788288f80242ed68971bc016ea9e7fae6e7e"
+      },
+      {
+        "_path": "lib/R/library/lobstr/html/R.css",
+        "path_type": "hardlink",
+        "sha256": "52144cf4c349f7f2cf131342f81bbc43c6514ba2274556815df88918fdeb189b",
+        "size_in_bytes": 1844,
+        "sha256_in_prefix": "52144cf4c349f7f2cf131342f81bbc43c6514ba2274556815df88918fdeb189b"
+      },
+      {
+        "_path": "lib/R/library/lobstr/libs/lobstr.so",
+        "path_type": "hardlink",
+        "sha256": "6d9e90546347acce8afa3aaff93eeb96a36d58c96e905944638aeb024b65c864",
+        "size_in_bytes": 95712,
+        "sha256_in_prefix": "6d9e90546347acce8afa3aaff93eeb96a36d58c96e905944638aeb024b65c864"
+      }
+    ]
+  },
+  "link": {
+    "source": "/home/gpelouze/.conda/pkgs/r-lobstr-1.1.2-r43ha18555a_4",
+    "type": 1
+  },
+  "requested_specs": [
+    "r-lobstr=1.1.2"
+  ]
+}
